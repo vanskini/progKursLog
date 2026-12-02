@@ -1,0 +1,51 @@
+\doxysection{Communicator.\+h}
+\hypertarget{Communicator_8h_source}{}\label{Communicator_8h_source}\index{src1/Communicator.h@{src1/Communicator.h}}
+\mbox{\hyperlink{Communicator_8h}{См. документацию.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00017\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00018\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00019\ \textcolor{preprocessor}{\#include\ <cstdint>}}
+\DoxyCodeLine{00020\ \textcolor{preprocessor}{\#include\ <tuple>}}
+\DoxyCodeLine{00021\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00022\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Base_8h}{Base.h}}"{}}}
+\DoxyCodeLine{00023\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Logger_8h}{Logger.h}}"{}}}
+\DoxyCodeLine{00024\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Calc_8h}{Calc.h}}"{}}}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00029\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classCommunicator}{Communicator}}\ \{}
+\DoxyCodeLine{00030\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00037\ \ \ \ \ \mbox{\hyperlink{classCommunicator}{Communicator}}(uint16\_t\ port,\ \mbox{\hyperlink{classBase}{Base}}\&\ base,\ \mbox{\hyperlink{classLogger}{Logger}}\&\ logger,\ \mbox{\hyperlink{classCalc}{Calc}}\&\ calc);}
+\DoxyCodeLine{00038\ \ \ \ \ \mbox{\hyperlink{classCommunicator}{\string~Communicator}}();}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00044\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classCommunicator_a142fae13b16b166519315f248a513c62}{start}}();}
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00051\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classCommunicator_afde01eacd25beca129f3ab3374ef078c}{run}}();}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00056\ \ \ \ \ std::string\ \mbox{\hyperlink{classCommunicator_a608949d7d49aa263743e56b8f0c81203}{sha256Hex}}(\textcolor{keyword}{const}\ std::string\&\ input)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00064\ \ \ \ \ std::tuple<std::string,\ std::string,\ std::string>}
+\DoxyCodeLine{00065\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classCommunicator_ae8873b35d5883912f344537548fc2e12}{parseAuthMessage}}(\textcolor{keyword}{const}\ std::string\&\ msg)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00066\ }
+\DoxyCodeLine{00077\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classCommunicator_a53a60b6b4f59970d99fed40bc4dd58a1}{verifyHash}}(\textcolor{keyword}{const}\ std::string\&\ login,}
+\DoxyCodeLine{00078\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ salt,}
+\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ hash)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00080\ }
+\DoxyCodeLine{00081\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00085\ \ \ \ \ \textcolor{keywordtype}{void}\ serveClient(\textcolor{keywordtype}{int}\ clientFd,\ \textcolor{keyword}{const}\ std::string\&\ peer);}
+\DoxyCodeLine{00086\ }
+\DoxyCodeLine{00094\ \ \ \ \ \textcolor{keywordtype}{bool}\ authenticate(\textcolor{keywordtype}{int}\ fd,\ std::string\&\ outLogin);}
+\DoxyCodeLine{00095\ }
+\DoxyCodeLine{00100\ \ \ \ \ \textcolor{keywordtype}{void}\ recvExact(\textcolor{keywordtype}{int}\ fd,\ \textcolor{keywordtype}{void}*\ buf,\ \textcolor{keywordtype}{size\_t}\ n);}
+\DoxyCodeLine{00101\ }
+\DoxyCodeLine{00106\ \ \ \ \ \textcolor{keywordtype}{void}\ sendExact(\textcolor{keywordtype}{int}\ fd,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{void}*\ buf,\ \textcolor{keywordtype}{size\_t}\ n);}
+\DoxyCodeLine{00107\ }
+\DoxyCodeLine{00111\ \ \ \ \ \textcolor{keywordtype}{void}\ sendLine(\textcolor{keywordtype}{int}\ fd,\ \textcolor{keyword}{const}\ std::string\&\ s);}
+\DoxyCodeLine{00112\ }
+\DoxyCodeLine{00113\ \ \ \ \ \textcolor{keywordtype}{int}\ \ \ \ \ \ listenFd\_\ =\ -\/1;\ }
+\DoxyCodeLine{00114\ \ \ \ \ uint16\_t\ port\_;\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00115\ \ \ \ \ \mbox{\hyperlink{classBase}{Base}}\&\ \ \ \ base\_;\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00116\ \ \ \ \ \mbox{\hyperlink{classLogger}{Logger}}\&\ \ logger\_;\ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00117\ \ \ \ \ \mbox{\hyperlink{classCalc}{Calc}}\&\ \ \ \ calc\_;\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00118\ \};}
+
+\end{DoxyCode}

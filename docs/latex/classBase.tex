@@ -1,0 +1,68 @@
+\doxysection{Класс Base}
+\hypertarget{classBase}{}\label{classBase}\index{Base@{Base}}
+
+
+Текстовая база «логин\+:пароль».  
+
+
+
+
+{\ttfamily \#include $<$Base.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classBase_adc24a05bde0f1416f848b48b6ca8dd1c}{load}} (const std\+::string \&path)
+\begin{DoxyCompactList}\small\item\em Загружает базу из файла. \end{DoxyCompactList}\item 
+\Hypertarget{classBase_a07ef2e214cdaecea769f789b1974c191}\label{classBase_a07ef2e214cdaecea769f789b1974c191} 
+bool {\bfseries find\+Login} (const std\+::string \&login) const
+\begin{DoxyCompactList}\small\item\em Проверяет наличие логина в базе. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classBase_ad4435a32e8e6d33ebf8d8d962994a6a3}{get\+Password}} (const std\+::string \&login) const
+\begin{DoxyCompactList}\small\item\em Возвращает пароль по логину. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Текстовая база «логин\+:пароль». 
+
+\doxysubsection{Методы}
+\Hypertarget{classBase_ad4435a32e8e6d33ebf8d8d962994a6a3}\label{classBase_ad4435a32e8e6d33ebf8d8d962994a6a3} 
+\index{Base@{Base}!getPassword@{getPassword}}
+\index{getPassword@{getPassword}!Base@{Base}}
+\doxysubsubsection{\texorpdfstring{getPassword()}{getPassword()}}
+{\footnotesize\ttfamily std\+::string Base\+::get\+Password (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{login }\end{DoxyParamCaption}) const}
+
+
+
+Возвращает пароль по логину. 
+
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classBaseError}{Base\+Error}} & если логин не найден. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classBase_adc24a05bde0f1416f848b48b6ca8dd1c}\label{classBase_adc24a05bde0f1416f848b48b6ca8dd1c} 
+\index{Base@{Base}!load@{load}}
+\index{load@{load}!Base@{Base}}
+\doxysubsubsection{\texorpdfstring{load()}{load()}}
+{\footnotesize\ttfamily void Base\+::load (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{path }\end{DoxyParamCaption})}
+
+
+
+Загружает базу из файла. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em path} & Путь к файлу. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classBaseError}{Base\+Error}} & если файл не удалось открыть или строка имеет неверный формат.\\
+\hline
+\end{DoxyExceptions}
+Перед загрузкой содержимое базы очищается. 
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+src1/\mbox{\hyperlink{Base_8h}{Base.\+h}}\item 
+inc/Base.\+cpp\end{DoxyCompactItemize}

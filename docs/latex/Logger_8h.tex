@@ -1,0 +1,41 @@
+\doxysection{Файл src1/\+Logger.h}
+\hypertarget{Logger_8h}{}\label{Logger_8h}\index{src1/Logger.h@{src1/Logger.h}}
+
+
+Простой потокобезопасный логгер с временными метками.  
+
+
+{\ttfamily \#include $<$string$>$}\newline
+{\ttfamily \#include $<$fstream$>$}\newline
+Граф включаемых заголовочных файлов для Logger.\+h\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=198pt]{Logger_8h__incl}
+\end{center}
+\end{figure}
+Граф файлов, в которые включается этот файл\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=200pt]{Logger_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Классы}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classLogger}{Logger}}
+\begin{DoxyCompactList}\small\item\em Логгер сообщений с меткой времени и уровнем важности. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Простой потокобезопасный логгер с временными метками. 
+
+Запись производится в файл в режиме дозаписи (append) с обязательным flush после каждой строки. Формат строки\+: 
+\begin{DoxyCode}{0}
+\DoxyCodeLine{YYYY-\/MM-\/DD\ HH:MM:SS\ [INFO|CRIT]\ <message>}
+
+\end{DoxyCode}
+ 

@@ -1,0 +1,30 @@
+\doxysection{Interface.\+h}
+\hypertarget{Interface_8h_source}{}\label{Interface_8h_source}\index{src1/Interface.h@{src1/Interface.h}}
+\mbox{\hyperlink{Interface_8h}{См. документацию.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <cstdint>}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00012\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structParams}{Params}}\ \{}
+\DoxyCodeLine{00013\ \ \ \ \ std::string\ \mbox{\hyperlink{structParams_a81b6ad020a0c0c6b3ad616a8843aece7}{baseFile}}\ =\ \textcolor{stringliteral}{"{}/etc/vcalc.conf"{}};\ }
+\DoxyCodeLine{00014\ \ \ \ \ std::string\ \mbox{\hyperlink{structParams_a0df9a020ab892dd684833c2ec4c2f41c}{logFile}}\ \ =\ \textcolor{stringliteral}{"{}/var/log/vcalc.log"{}};\ }
+\DoxyCodeLine{00015\ \ \ \ \ uint16\_t\ \ \ \ \mbox{\hyperlink{structParams_aca9bfc4faa36db1532c9d5af12ec22b0}{port}}\ \ \ \ \ =\ 33333;\ }
+\DoxyCodeLine{00016\ \};}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00027\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classInterface}{Interface}}\ \{}
+\DoxyCodeLine{00028\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00029\ \ \ \ \ \mbox{\hyperlink{classInterface}{Interface}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classInterface_a6d5979a1d62901a42af36c4b6b90bf0b}{parseArguments}}(\textcolor{keywordtype}{int}\ argc,\ \textcolor{keywordtype}{char}**\ argv);}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00045\ \ \ \ \ std::string\ \mbox{\hyperlink{classInterface_afa46ce1470c0bed13e156d1a53882f5b}{displayHelp}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00050\ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{structParams}{Params}}\&\ \mbox{\hyperlink{classInterface_a62595394f5a7b44232474cd260e25811}{getParams}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ params\_;\ \}}
+\DoxyCodeLine{00051\ }
+\DoxyCodeLine{00052\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00053\ \ \ \ \ \mbox{\hyperlink{structParams}{Params}}\ params\_;\ }
+\DoxyCodeLine{00054\ \};}
+
+\end{DoxyCode}

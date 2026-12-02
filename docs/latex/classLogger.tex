@@ -1,0 +1,70 @@
+\doxysection{Класс Logger}
+\hypertarget{classLogger}{}\label{classLogger}\index{Logger@{Logger}}
+
+
+Логгер сообщений с меткой времени и уровнем важности.  
+
+
+
+
+{\ttfamily \#include $<$Logger.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classLogger_a9c5e75850db50c2698f7872e5910c567}{Logger}} (const std\+::string \&path)
+\begin{DoxyCompactList}\small\item\em Открывает лог-\/файл. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classLogger_a638c4f450f420794dce41bde8121570c}{write\+Log}} (const std\+::string \&message, bool is\+Critical)
+\begin{DoxyCompactList}\small\item\em Записывает сообщение в лог. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Логгер сообщений с меткой времени и уровнем важности. 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classLogger_a9c5e75850db50c2698f7872e5910c567}\label{classLogger_a9c5e75850db50c2698f7872e5910c567} 
+\index{Logger@{Logger}!Logger@{Logger}}
+\index{Logger@{Logger}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{Logger()}{Logger()}}
+{\footnotesize\ttfamily Logger\+::\+Logger (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{path }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Открывает лог-\/файл. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em path} & Путь к лог-\/файлу. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classInterfaceError}{Interface\+Error}} & если файл не удалось открыть. \\
+\hline
+\end{DoxyExceptions}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classLogger_a638c4f450f420794dce41bde8121570c}\label{classLogger_a638c4f450f420794dce41bde8121570c} 
+\index{Logger@{Logger}!writeLog@{writeLog}}
+\index{writeLog@{writeLog}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{writeLog()}{writeLog()}}
+{\footnotesize\ttfamily void Logger\+::write\+Log (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{message,  }\item[{bool}]{is\+Critical }\end{DoxyParamCaption})}
+
+
+
+Записывает сообщение в лог. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em message} & Текст сообщения. \\
+\hline
+{\em is\+Critical} & true — метка CRIT, false — метка INFO.\\
+\hline
+\end{DoxyParams}
+Если файл не откры, запись молча игнорируется. 
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+src1/\mbox{\hyperlink{Logger_8h}{Logger.\+h}}\item 
+inc/Logger.\+cpp\end{DoxyCompactItemize}

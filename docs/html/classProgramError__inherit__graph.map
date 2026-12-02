@@ -1,0 +1,15 @@
+<map id="ProgramError" name="ProgramError">
+<area shape="rect" id="Node000001" title="Базовый класс для всех исключений программы." alt="" coords="237,79,345,104"/>
+<area shape="rect" id="Node000003" href="$classBaseError.html" title="Ошибка работы с файлом базы аутентификации." alt="" coords="5,152,91,177"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="240,110,88,154,87,149,238,105"/>
+<area shape="rect" id="Node000004" href="$classCryptoError.html" title="Ошибка криптографических операций (хэширование, разбор auth&#45;сообщения)." alt="" coords="115,152,211,177"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="259,113,185,154,182,149,257,108"/>
+<area shape="rect" id="Node000005" href="$classInterfaceError.html" title="Ошибка разбора аргументов командной строки или конфигурации." alt="" coords="235,152,346,177"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="293,118,293,152,288,152,288,118"/>
+<area shape="rect" id="Node000006" href="$classNetworkError.html" title="Ошибка сетевого взаимодействия (socket/bind/listen/recv/send)." alt="" coords="370,152,478,177"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="325,108,403,149,401,154,323,113"/>
+<area shape="rect" id="Node000007" href="$classNoCritError.html" title="Служебное исключение (в текущей реализации не используется)." alt="" coords="502,152,597,177"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="346,105,508,149,507,154,345,110"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="221,5,360,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="293,44,293,79,288,79,288,44"/>
+</map>

@@ -1,0 +1,67 @@
+\doxysection{Класс Interface}
+\hypertarget{classInterface}{}\label{classInterface}\index{Interface@{Interface}}
+
+
+Интерфейс разбора командной строки.  
+
+
+
+
+{\ttfamily \#include $<$Interface.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{classInterface_a6d5979a1d62901a42af36c4b6b90bf0b}{parse\+Arguments}} (int argc, char \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}argv)
+\begin{DoxyCompactList}\small\item\em Разбирает аргументы командной строки и заполняет params\+\_\+. \end{DoxyCompactList}\item 
+\Hypertarget{classInterface_afa46ce1470c0bed13e156d1a53882f5b}\label{classInterface_afa46ce1470c0bed13e156d1a53882f5b} 
+std\+::string {\bfseries display\+Help} () const
+\begin{DoxyCompactList}\small\item\em Возвращает текст справки по использованию программы. \end{DoxyCompactList}\item 
+\Hypertarget{classInterface_a62595394f5a7b44232474cd260e25811}\label{classInterface_a62595394f5a7b44232474cd260e25811} 
+const \mbox{\hyperlink{structParams}{Params}} \& {\bfseries get\+Params} () const
+\begin{DoxyCompactList}\small\item\em Возвращает разобранные параметры запуска. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Интерфейс разбора командной строки. 
+
+Поддерживает опции\+:
+\begin{DoxyItemize}
+\item {\ttfamily -\/h}, {\ttfamily -\/-\/help} — показать справку;
+\item {\ttfamily -\/b}, {\ttfamily -\/-\/base \texorpdfstring{$<$}{<}path\texorpdfstring{$>$}{>}} — путь к базе аутентификации;
+\item {\ttfamily -\/l}, {\ttfamily -\/-\/log \texorpdfstring{$<$}{<}path\texorpdfstring{$>$}{>}} — путь к лог-\/файлу;
+\item {\ttfamily -\/p}, {\ttfamily -\/-\/port \texorpdfstring{$<$}{<}n\texorpdfstring{$>$}{>}} — TCP-\/порт (1..65535). 
+\end{DoxyItemize}
+
+\doxysubsection{Методы}
+\Hypertarget{classInterface_a6d5979a1d62901a42af36c4b6b90bf0b}\label{classInterface_a6d5979a1d62901a42af36c4b6b90bf0b} 
+\index{Interface@{Interface}!parseArguments@{parseArguments}}
+\index{parseArguments@{parseArguments}!Interface@{Interface}}
+\doxysubsubsection{\texorpdfstring{parseArguments()}{parseArguments()}}
+{\footnotesize\ttfamily bool Interface\+::parse\+Arguments (\begin{DoxyParamCaption}\item[{int}]{argc,  }\item[{char \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}}]{argv }\end{DoxyParamCaption})}
+
+
+
+Разбирает аргументы командной строки и заполняет params\+\_\+. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em argc} & Количество аргументов. \\
+\hline
+{\em argv} & Массив аргументов (argv\mbox{[}0\mbox{]} — имя программы). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true, если аргументы корректны и можно запускать сервер; false, если запрошена справка или аргументы отсутствуют. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classInterfaceError}{Interface\+Error}} & при некорректном значении опции или неизвестной опции. \\
+\hline
+\end{DoxyExceptions}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+src1/\mbox{\hyperlink{Interface_8h}{Interface.\+h}}\item 
+inc/Interface.\+cpp\end{DoxyCompactItemize}

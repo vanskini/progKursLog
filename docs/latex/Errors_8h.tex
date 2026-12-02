@@ -1,0 +1,38 @@
+\doxysection{Файл src1/\+Errors.h}
+\hypertarget{Errors_8h}{}\label{Errors_8h}\index{src1/Errors.h@{src1/Errors.h}}
+
+
+Иерархия исключений программы vcalc.  
+
+
+{\ttfamily \#include $<$stdexcept$>$}\newline
+{\ttfamily \#include $<$string$>$}\newline
+Граф включаемых заголовочных файлов для Errors.\+h\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=208pt]{Errors_8h__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Классы}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classProgramError}{Program\+Error}}
+\begin{DoxyCompactList}\small\item\em Базовый класс для всех исключений программы. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classInterfaceError}{Interface\+Error}}
+\begin{DoxyCompactList}\small\item\em Ошибка разбора аргументов командной строки или конфигурации. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classBaseError}{Base\+Error}}
+\begin{DoxyCompactList}\small\item\em Ошибка работы с файлом базы аутентификации. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classCryptoError}{Crypto\+Error}}
+\begin{DoxyCompactList}\small\item\em Ошибка криптографических операций (хэширование, разбор auth-\/сообщения). \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classNetworkError}{Network\+Error}}
+\begin{DoxyCompactList}\small\item\em Ошибка сетевого взаимодействия (socket/bind/listen/recv/send). \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classNoCritError}{No\+Crit\+Error}}
+\begin{DoxyCompactList}\small\item\em Служебное исключение (в текущей реализации не используется). \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Иерархия исключений программы vcalc. 
+
+Все исключения наследуются от \doxylink{classProgramError}{Program\+Error}, который в свою очередь является наследником std\+::runtime\+\_\+error. Это позволяет ловить ошибки как по конкретному типу, так и по общему базовому классу. 

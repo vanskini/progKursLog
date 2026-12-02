@@ -1,0 +1,53 @@
+\doxysection{Класс Calc}
+\hypertarget{classCalc}{}\label{classCalc}\index{Calc@{Calc}}
+
+
+Класс с вычислительными функциями.  
+
+
+
+
+{\ttfamily \#include $<$Calc.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+float \mbox{\hyperlink{classCalc_a2abd8caac2a20c6d19de91da0b5bb6cb}{sum\+Squares}} (const std\+::vector$<$ float $>$ \&v) const
+\begin{DoxyCompactList}\small\item\em Вычисляет сумму квадратов элементов вектора. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс с вычислительными функциями. 
+
+\doxysubsection{Методы}
+\Hypertarget{classCalc_a2abd8caac2a20c6d19de91da0b5bb6cb}\label{classCalc_a2abd8caac2a20c6d19de91da0b5bb6cb} 
+\index{Calc@{Calc}!sumSquares@{sumSquares}}
+\index{sumSquares@{sumSquares}!Calc@{Calc}}
+\doxysubsubsection{\texorpdfstring{sumSquares()}{sumSquares()}}
+{\footnotesize\ttfamily float Calc\+::sum\+Squares (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ float $>$ \&}]{v }\end{DoxyParamCaption}) const}
+
+
+
+Вычисляет сумму квадратов элементов вектора. 
+
+Аккумулирование ведётся в double для снижения погрешности. Результат приводится к float с насыщением\+:
+\begin{DoxyItemize}
+\item при NaN на входе возвращается quiet\+\_\+\+NaN;
+\item при превышении FLT\+\_\+\+MAX возвращается +inf;
+\item при значении ниже -\/FLT\+\_\+\+MAX — -\/inf (практически недостижимо для суммы квадратов, но обрабатывается для полноты).
+\end{DoxyItemize}
+
+
+\begin{DoxyParams}{Аргументы}
+{\em v} & Входной вектор, который может быть пустым — результат 0.\+0f. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Сумма квадратов в типе float. 
+\end{DoxyReturn}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+src1/\mbox{\hyperlink{Calc_8h}{Calc.\+h}}\item 
+inc/Calc.\+cpp\end{DoxyCompactItemize}

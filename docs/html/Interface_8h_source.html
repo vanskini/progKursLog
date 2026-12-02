@@ -1,0 +1,126 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>vcalc: Исходный файл src1/Interface.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">vcalc
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_5010e5fe3ed11acbabcef5a1c29e1201.html">src1</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="headertitle"><div class="title">Interface.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="Interface_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="foldopen" id="foldopen00012" data-start="{" data-end="};">
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="structParams.html">   12</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structParams.html">Params</a> {</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="structParams.html#a81b6ad020a0c0c6b3ad616a8843aece7">   13</a></span>    std::string <a class="code hl_variable" href="structParams.html#a81b6ad020a0c0c6b3ad616a8843aece7">baseFile</a> = <span class="stringliteral">&quot;/etc/vcalc.conf&quot;</span>; </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="structParams.html#a0df9a020ab892dd684833c2ec4c2f41c">   14</a></span>    std::string <a class="code hl_variable" href="structParams.html#a0df9a020ab892dd684833c2ec4c2f41c">logFile</a>  = <span class="stringliteral">&quot;/var/log/vcalc.log&quot;</span>; </div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="structParams.html#aca9bfc4faa36db1532c9d5af12ec22b0">   15</a></span>    uint16_t    <a class="code hl_variable" href="structParams.html#aca9bfc4faa36db1532c9d5af12ec22b0">port</a>     = 33333; </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>};</div>
+</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="foldopen" id="foldopen00027" data-start="{" data-end="};">
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="classInterface.html">   27</a></span><span class="keyword">class </span><a class="code hl_class" href="classInterface.html">Interface</a> {</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <a class="code hl_class" href="classInterface.html">Interface</a>() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classInterface.html#a6d5979a1d62901a42af36c4b6b90bf0b">parseArguments</a>(<span class="keywordtype">int</span> argc, <span class="keywordtype">char</span>** argv);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    std::string <a class="code hl_function" href="classInterface.html#afa46ce1470c0bed13e156d1a53882f5b">displayHelp</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classInterface.html#a62595394f5a7b44232474cd260e25811">   50</a></span>    <span class="keyword">const</span> <a class="code hl_struct" href="structParams.html">Params</a>&amp; <a class="code hl_function" href="classInterface.html#a62595394f5a7b44232474cd260e25811">getParams</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> params_; }</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <a class="code hl_struct" href="structParams.html">Params</a> params_; </div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>};</div>
+</div>
+<div class="ttc" id="aclassInterface_html"><div class="ttname"><a href="classInterface.html">Interface</a></div><div class="ttdoc">Интерфейс разбора командной строки.</div><div class="ttdef"><b>Definition</b> Interface.h:27</div></div>
+<div class="ttc" id="aclassInterface_html_a62595394f5a7b44232474cd260e25811"><div class="ttname"><a href="classInterface.html#a62595394f5a7b44232474cd260e25811">Interface::getParams</a></div><div class="ttdeci">const Params &amp; getParams() const</div><div class="ttdoc">Возвращает разобранные параметры запуска.</div><div class="ttdef"><b>Definition</b> Interface.h:50</div></div>
+<div class="ttc" id="aclassInterface_html_a6d5979a1d62901a42af36c4b6b90bf0b"><div class="ttname"><a href="classInterface.html#a6d5979a1d62901a42af36c4b6b90bf0b">Interface::parseArguments</a></div><div class="ttdeci">bool parseArguments(int argc, char **argv)</div><div class="ttdoc">Разбирает аргументы командной строки и заполняет params_.</div><div class="ttdef"><b>Definition</b> Interface.cpp:7</div></div>
+<div class="ttc" id="aclassInterface_html_afa46ce1470c0bed13e156d1a53882f5b"><div class="ttname"><a href="classInterface.html#afa46ce1470c0bed13e156d1a53882f5b">Interface::displayHelp</a></div><div class="ttdeci">std::string displayHelp() const</div><div class="ttdoc">Возвращает текст справки по использованию программы.</div><div class="ttdef"><b>Definition</b> Interface.cpp:49</div></div>
+<div class="ttc" id="astructParams_html"><div class="ttname"><a href="structParams.html">Params</a></div><div class="ttdoc">Параметры запуска сервера.</div><div class="ttdef"><b>Definition</b> Interface.h:12</div></div>
+<div class="ttc" id="astructParams_html_a0df9a020ab892dd684833c2ec4c2f41c"><div class="ttname"><a href="structParams.html#a0df9a020ab892dd684833c2ec4c2f41c">Params::logFile</a></div><div class="ttdeci">std::string logFile</div><div class="ttdoc">Путь к лог-файлу.</div><div class="ttdef"><b>Definition</b> Interface.h:14</div></div>
+<div class="ttc" id="astructParams_html_a81b6ad020a0c0c6b3ad616a8843aece7"><div class="ttname"><a href="structParams.html#a81b6ad020a0c0c6b3ad616a8843aece7">Params::baseFile</a></div><div class="ttdeci">std::string baseFile</div><div class="ttdoc">Путь к файлу базы логинов/паролей.</div><div class="ttdef"><b>Definition</b> Interface.h:13</div></div>
+<div class="ttc" id="astructParams_html_aca9bfc4faa36db1532c9d5af12ec22b0"><div class="ttname"><a href="structParams.html#aca9bfc4faa36db1532c9d5af12ec22b0">Params::port</a></div><div class="ttdeci">uint16_t port</div><div class="ttdoc">TCP-порт прослушивания (1..65535).</div><div class="ttdef"><b>Definition</b> Interface.h:15</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

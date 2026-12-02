@@ -1,0 +1,149 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>vcalc: Исходный файл src1/Communicator.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">vcalc
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_5010e5fe3ed11acbabcef5a1c29e1201.html">src1</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="headertitle"><div class="title">Communicator.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="Communicator_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="preprocessor">#include &lt;tuple&gt;</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="preprocessor">#include &quot;<a class="code" href="Base_8h.html">Base.h</a>&quot;</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="preprocessor">#include &quot;<a class="code" href="Logger_8h.html">Logger.h</a>&quot;</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="preprocessor">#include &quot;<a class="code" href="Calc_8h.html">Calc.h</a>&quot;</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
+<div class="foldopen" id="foldopen00029" data-start="{" data-end="};">
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="classCommunicator.html">   29</a></span><span class="keyword">class </span><a class="code hl_class" href="classCommunicator.html">Communicator</a> {</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <a class="code hl_class" href="classCommunicator.html">Communicator</a>(uint16_t port, <a class="code hl_class" href="classBase.html">Base</a>&amp; base, <a class="code hl_class" href="classLogger.html">Logger</a>&amp; logger, <a class="code hl_class" href="classCalc.html">Calc</a>&amp; calc);</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <a class="code hl_class" href="classCommunicator.html">~Communicator</a>();</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCommunicator.html#a142fae13b16b166519315f248a513c62">start</a>();</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCommunicator.html#afde01eacd25beca129f3ab3374ef078c">run</a>();</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    std::string <a class="code hl_function" href="classCommunicator.html#a608949d7d49aa263743e56b8f0c81203">sha256Hex</a>(<span class="keyword">const</span> std::string&amp; input) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    std::tuple&lt;std::string, std::string, std::string&gt;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>        <a class="code hl_function" href="classCommunicator.html#ae8873b35d5883912f344537548fc2e12">parseAuthMessage</a>(<span class="keyword">const</span> std::string&amp; msg) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span> </div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classCommunicator.html#a53a60b6b4f59970d99fed40bc4dd58a1">verifyHash</a>(<span class="keyword">const</span> std::string&amp; login,</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>                    <span class="keyword">const</span> std::string&amp; salt,</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>                    <span class="keyword">const</span> std::string&amp; hash) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span> </div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>    <span class="keywordtype">void</span> serveClient(<span class="keywordtype">int</span> clientFd, <span class="keyword">const</span> std::string&amp; peer);</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span> </div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>    <span class="keywordtype">bool</span> authenticate(<span class="keywordtype">int</span> fd, std::string&amp; outLogin);</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span> </div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    <span class="keywordtype">void</span> recvExact(<span class="keywordtype">int</span> fd, <span class="keywordtype">void</span>* buf, <span class="keywordtype">size_t</span> n);</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span> </div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>    <span class="keywordtype">void</span> sendExact(<span class="keywordtype">int</span> fd, <span class="keyword">const</span> <span class="keywordtype">void</span>* buf, <span class="keywordtype">size_t</span> n);</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span> </div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>    <span class="keywordtype">void</span> sendLine(<span class="keywordtype">int</span> fd, <span class="keyword">const</span> std::string&amp; s);</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span> </div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>    <span class="keywordtype">int</span>      listenFd_ = -1; </div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    uint16_t port_;          </div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>    <a class="code hl_class" href="classBase.html">Base</a>&amp;    base_;          </div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    <a class="code hl_class" href="classLogger.html">Logger</a>&amp;  logger_;        </div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <a class="code hl_class" href="classCalc.html">Calc</a>&amp;    calc_;          </div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>};</div>
+</div>
+<div class="ttc" id="aBase_8h_html"><div class="ttname"><a href="Base_8h.html">Base.h</a></div><div class="ttdoc">Загрузка и поиск учётных данных в текстовой базе.</div></div>
+<div class="ttc" id="aCalc_8h_html"><div class="ttname"><a href="Calc_8h.html">Calc.h</a></div><div class="ttdoc">Вычислительное ядро сервера.</div></div>
+<div class="ttc" id="aLogger_8h_html"><div class="ttname"><a href="Logger_8h.html">Logger.h</a></div><div class="ttdoc">Простой потокобезопасный логгер с временными метками.</div></div>
+<div class="ttc" id="aclassBase_html"><div class="ttname"><a href="classBase.html">Base</a></div><div class="ttdoc">Текстовая база «логин:пароль».</div><div class="ttdef"><b>Definition</b> Base.h:15</div></div>
+<div class="ttc" id="aclassCalc_html"><div class="ttname"><a href="classCalc.html">Calc</a></div><div class="ttdoc">Класс с вычислительными функциями.</div><div class="ttdef"><b>Definition</b> Calc.h:11</div></div>
+<div class="ttc" id="aclassCommunicator_html"><div class="ttname"><a href="classCommunicator.html">Communicator</a></div><div class="ttdoc">TCP-сервер аутентификации и вычислений.</div><div class="ttdef"><b>Definition</b> Communicator.h:29</div></div>
+<div class="ttc" id="aclassCommunicator_html_a142fae13b16b166519315f248a513c62"><div class="ttname"><a href="classCommunicator.html#a142fae13b16b166519315f248a513c62">Communicator::start</a></div><div class="ttdeci">void start()</div><div class="ttdoc">Создаёт сокет, настраивает SO_REUSEADDR, выполняет bind/listen.</div><div class="ttdef"><b>Definition</b> Communicator.cpp:34</div></div>
+<div class="ttc" id="aclassCommunicator_html_a53a60b6b4f59970d99fed40bc4dd58a1"><div class="ttname"><a href="classCommunicator.html#a53a60b6b4f59970d99fed40bc4dd58a1">Communicator::verifyHash</a></div><div class="ttdeci">bool verifyHash(const std::string &amp;login, const std::string &amp;salt, const std::string &amp;hash) const</div><div class="ttdoc">Проверяет соответствие hash = SHA256(salt + password).</div><div class="ttdef"><b>Definition</b> Communicator.cpp:131</div></div>
+<div class="ttc" id="aclassCommunicator_html_a608949d7d49aa263743e56b8f0c81203"><div class="ttname"><a href="classCommunicator.html#a608949d7d49aa263743e56b8f0c81203">Communicator::sha256Hex</a></div><div class="ttdeci">std::string sha256Hex(const std::string &amp;input) const</div><div class="ttdoc">Возвращает SHA-256 от строки в hex-представлении (нижний регистр).</div><div class="ttdef"><b>Definition</b> Communicator.cpp:107</div></div>
+<div class="ttc" id="aclassCommunicator_html_ae8873b35d5883912f344537548fc2e12"><div class="ttname"><a href="classCommunicator.html#ae8873b35d5883912f344537548fc2e12">Communicator::parseAuthMessage</a></div><div class="ttdeci">std::tuple&lt; std::string, std::string, std::string &gt; parseAuthMessage(const std::string &amp;msg) const</div><div class="ttdoc">Разбирает auth-сообщение на компоненты.</div><div class="ttdef"><b>Definition</b> Communicator.cpp:117</div></div>
+<div class="ttc" id="aclassCommunicator_html_afde01eacd25beca129f3ab3374ef078c"><div class="ttname"><a href="classCommunicator.html#afde01eacd25beca129f3ab3374ef078c">Communicator::run</a></div><div class="ttdeci">void run()</div><div class="ttdoc">Бесконечный цикл accept() с обработкой каждого клиента.</div><div class="ttdef"><b>Definition</b> Communicator.cpp:55</div></div>
+<div class="ttc" id="aclassLogger_html"><div class="ttname"><a href="classLogger.html">Logger</a></div><div class="ttdoc">Логгер сообщений с меткой времени и уровнем важности.</div><div class="ttdef"><b>Definition</b> Logger.h:18</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

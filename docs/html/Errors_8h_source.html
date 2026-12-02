@@ -1,0 +1,143 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>vcalc: Исходный файл src1/Errors.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">vcalc
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_5010e5fe3ed11acbabcef5a1c29e1201.html">src1</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="headertitle"><div class="title">Errors.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="Errors_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;stdexcept&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="foldopen" id="foldopen00016" data-start="{" data-end="};">
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="classProgramError.html">   16</a></span><span class="keyword">class </span><a class="code hl_class" href="classProgramError.html">ProgramError</a> : <span class="keyword">public</span> std::runtime_error {</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="classProgramError.html#adb5d33c7a9de57599c230187cefab2b2">   21</a></span>    <span class="keyword">explicit</span> <a class="code hl_function" href="classProgramError.html#adb5d33c7a9de57599c230187cefab2b2">ProgramError</a>(<span class="keyword">const</span> std::string&amp; msg) : std::runtime_error(msg) {}</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>};</div>
+</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
+<div class="foldopen" id="foldopen00027" data-start="{" data-end="};">
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="classInterfaceError.html">   27</a></span><span class="keyword">class </span><a class="code hl_class" href="classInterfaceError.html">InterfaceError</a> : <span class="keyword">public</span> <a class="code hl_class" href="classProgramError.html">ProgramError</a> {</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <span class="keyword">explicit</span> <a class="code hl_class" href="classInterfaceError.html">InterfaceError</a>(<span class="keyword">const</span> std::string&amp; msg) : <a class="code hl_class" href="classProgramError.html">ProgramError</a>(msg) {}</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>};</div>
+</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
+<div class="foldopen" id="foldopen00035" data-start="{" data-end="};">
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="classBaseError.html">   35</a></span><span class="keyword">class </span><a class="code hl_class" href="classBaseError.html">BaseError</a> : <span class="keyword">public</span> <a class="code hl_class" href="classProgramError.html">ProgramError</a> {</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keyword">explicit</span> <a class="code hl_class" href="classBaseError.html">BaseError</a>(<span class="keyword">const</span> std::string&amp; msg) : <a class="code hl_class" href="classProgramError.html">ProgramError</a>(msg) {}</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>};</div>
+</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
+<div class="foldopen" id="foldopen00043" data-start="{" data-end="};">
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="classCryptoError.html">   43</a></span><span class="keyword">class </span><a class="code hl_class" href="classCryptoError.html">CryptoError</a> : <span class="keyword">public</span> <a class="code hl_class" href="classProgramError.html">ProgramError</a> {</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <span class="keyword">explicit</span> <a class="code hl_class" href="classCryptoError.html">CryptoError</a>(<span class="keyword">const</span> std::string&amp; msg) : <a class="code hl_class" href="classProgramError.html">ProgramError</a>(msg) {}</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>};</div>
+</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
+<div class="foldopen" id="foldopen00051" data-start="{" data-end="};">
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="classNetworkError.html">   51</a></span><span class="keyword">class </span><a class="code hl_class" href="classNetworkError.html">NetworkError</a> : <span class="keyword">public</span> <a class="code hl_class" href="classProgramError.html">ProgramError</a> {</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <span class="keyword">explicit</span> <a class="code hl_class" href="classNetworkError.html">NetworkError</a>(<span class="keyword">const</span> std::string&amp; msg) : <a class="code hl_class" href="classProgramError.html">ProgramError</a>(msg) {}</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>};</div>
+</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
+<div class="foldopen" id="foldopen00059" data-start="{" data-end="};">
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="classNoCritError.html">   59</a></span><span class="keyword">class </span><a class="code hl_class" href="classNoCritError.html">NoCritError</a> : <span class="keyword">public</span> <a class="code hl_class" href="classProgramError.html">ProgramError</a> {</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keyword">explicit</span> <a class="code hl_class" href="classNoCritError.html">NoCritError</a>(<span class="keyword">const</span> std::string&amp; msg) : <a class="code hl_class" href="classProgramError.html">ProgramError</a>(msg) {}</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>};</div>
+</div>
+<div class="ttc" id="aclassBaseError_html"><div class="ttname"><a href="classBaseError.html">BaseError</a></div><div class="ttdoc">Ошибка работы с файлом базы аутентификации.</div><div class="ttdef"><b>Definition</b> Errors.h:35</div></div>
+<div class="ttc" id="aclassCryptoError_html"><div class="ttname"><a href="classCryptoError.html">CryptoError</a></div><div class="ttdoc">Ошибка криптографических операций (хэширование, разбор auth-сообщения).</div><div class="ttdef"><b>Definition</b> Errors.h:43</div></div>
+<div class="ttc" id="aclassInterfaceError_html"><div class="ttname"><a href="classInterfaceError.html">InterfaceError</a></div><div class="ttdoc">Ошибка разбора аргументов командной строки или конфигурации.</div><div class="ttdef"><b>Definition</b> Errors.h:27</div></div>
+<div class="ttc" id="aclassNetworkError_html"><div class="ttname"><a href="classNetworkError.html">NetworkError</a></div><div class="ttdoc">Ошибка сетевого взаимодействия (socket/bind/listen/recv/send).</div><div class="ttdef"><b>Definition</b> Errors.h:51</div></div>
+<div class="ttc" id="aclassNoCritError_html"><div class="ttname"><a href="classNoCritError.html">NoCritError</a></div><div class="ttdoc">Служебное исключение (в текущей реализации не используется).</div><div class="ttdef"><b>Definition</b> Errors.h:59</div></div>
+<div class="ttc" id="aclassProgramError_html"><div class="ttname"><a href="classProgramError.html">ProgramError</a></div><div class="ttdoc">Базовый класс для всех исключений программы.</div><div class="ttdef"><b>Definition</b> Errors.h:16</div></div>
+<div class="ttc" id="aclassProgramError_html_adb5d33c7a9de57599c230187cefab2b2"><div class="ttname"><a href="classProgramError.html#adb5d33c7a9de57599c230187cefab2b2">ProgramError::ProgramError</a></div><div class="ttdeci">ProgramError(const std::string &amp;msg)</div><div class="ttdef"><b>Definition</b> Errors.h:21</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

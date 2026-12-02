@@ -1,0 +1,298 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>vcalc: Класс Communicator</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">vcalc
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="classCommunicator-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс Communicator</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>TCP-сервер аутентификации и вычислений.  
+ <a href="classCommunicator.html#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="Communicator_8h_source.html">Communicator.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a9bba594a0085a3ba0aa31743e7ad713e" id="r_a9bba594a0085a3ba0aa31743e7ad713e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#a9bba594a0085a3ba0aa31743e7ad713e">Communicator</a> (uint16_t port, <a class="el" href="classBase.html">Base</a> &amp;base, <a class="el" href="classLogger.html">Logger</a> &amp;logger, <a class="el" href="classCalc.html">Calc</a> &amp;calc)</td></tr>
+<tr class="separator:a9bba594a0085a3ba0aa31743e7ad713e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a142fae13b16b166519315f248a513c62" id="r_a142fae13b16b166519315f248a513c62"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#a142fae13b16b166519315f248a513c62">start</a> ()</td></tr>
+<tr class="memdesc:a142fae13b16b166519315f248a513c62"><td class="mdescLeft">&#160;</td><td class="mdescRight">Создаёт сокет, настраивает SO_REUSEADDR, выполняет bind/listen.  <br /></td></tr>
+<tr class="separator:a142fae13b16b166519315f248a513c62"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afde01eacd25beca129f3ab3374ef078c" id="r_afde01eacd25beca129f3ab3374ef078c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#afde01eacd25beca129f3ab3374ef078c">run</a> ()</td></tr>
+<tr class="memdesc:afde01eacd25beca129f3ab3374ef078c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Бесконечный цикл accept() с обработкой каждого клиента.  <br /></td></tr>
+<tr class="separator:afde01eacd25beca129f3ab3374ef078c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a608949d7d49aa263743e56b8f0c81203" id="r_a608949d7d49aa263743e56b8f0c81203"><td class="memItemLeft" align="right" valign="top"><a id="a608949d7d49aa263743e56b8f0c81203" name="a608949d7d49aa263743e56b8f0c81203"></a>
+std::string&#160;</td><td class="memItemRight" valign="bottom"><b>sha256Hex</b> (const std::string &amp;input) const</td></tr>
+<tr class="memdesc:a608949d7d49aa263743e56b8f0c81203"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает SHA-256 от строки в hex-представлении (нижний регистр). <br /></td></tr>
+<tr class="separator:a608949d7d49aa263743e56b8f0c81203"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae8873b35d5883912f344537548fc2e12" id="r_ae8873b35d5883912f344537548fc2e12"><td class="memItemLeft" align="right" valign="top">std::tuple&lt; std::string, std::string, std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#ae8873b35d5883912f344537548fc2e12">parseAuthMessage</a> (const std::string &amp;msg) const</td></tr>
+<tr class="memdesc:ae8873b35d5883912f344537548fc2e12"><td class="mdescLeft">&#160;</td><td class="mdescRight">Разбирает auth-сообщение на компоненты.  <br /></td></tr>
+<tr class="separator:ae8873b35d5883912f344537548fc2e12"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a53a60b6b4f59970d99fed40bc4dd58a1" id="r_a53a60b6b4f59970d99fed40bc4dd58a1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#a53a60b6b4f59970d99fed40bc4dd58a1">verifyHash</a> (const std::string &amp;login, const std::string &amp;salt, const std::string &amp;hash) const</td></tr>
+<tr class="memdesc:a53a60b6b4f59970d99fed40bc4dd58a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет соответствие hash = SHA256(salt + password).  <br /></td></tr>
+<tr class="separator:a53a60b6b4f59970d99fed40bc4dd58a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>TCP-сервер аутентификации и вычислений. </p>
+</div><h2 class="groupheader">Конструктор(ы)</h2>
+<a id="a9bba594a0085a3ba0aa31743e7ad713e" name="a9bba594a0085a3ba0aa31743e7ad713e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9bba594a0085a3ba0aa31743e7ad713e">&#9670;&#160;</a></span>Communicator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Communicator::Communicator </td>
+          <td>(</td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>port</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classBase.html">Base</a> &amp;&#160;</td>
+          <td class="paramname"><em>base</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classLogger.html">Logger</a> &amp;&#160;</td>
+          <td class="paramname"><em>logger</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classCalc.html">Calc</a> &amp;&#160;</td>
+          <td class="paramname"><em>calc</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">port</td><td>TCP-порт прослушивания. </td></tr>
+    <tr><td class="paramname">base</td><td>Ссылка на базу учётных данных. </td></tr>
+    <tr><td class="paramname">logger</td><td>Ссылка на логгер. </td></tr>
+    <tr><td class="paramname">calc</td><td>Ссылка на вычислитель. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">Методы</h2>
+<a id="ae8873b35d5883912f344537548fc2e12" name="ae8873b35d5883912f344537548fc2e12"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae8873b35d5883912f344537548fc2e12">&#9670;&#160;</a></span>parseAuthMessage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::tuple&lt; std::string, std::string, std::string &gt; Communicator::parseAuthMessage </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>msg</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Разбирает auth-сообщение на компоненты. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">msg</td><td>Сообщение длиной не менее 80 символов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Кортеж (login, salt_hex, hash_hex). </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classCryptoError.html" title="Ошибка криптографических операций (хэширование, разбор auth-сообщения).">CryptoError</a></td><td>если сообщение короче ожидаемого или логин пуст. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="afde01eacd25beca129f3ab3374ef078c" name="afde01eacd25beca129f3ab3374ef078c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afde01eacd25beca129f3ab3374ef078c">&#9670;&#160;</a></span>run()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Communicator::run </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Бесконечный цикл accept() с обработкой каждого клиента. </p>
+<p>Исключения внутри serveClient логируются и не прерывают цикл. </p>
+
+</div>
+</div>
+<a id="a142fae13b16b166519315f248a513c62" name="a142fae13b16b166519315f248a513c62"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a142fae13b16b166519315f248a513c62">&#9670;&#160;</a></span>start()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Communicator::start </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Создаёт сокет, настраивает SO_REUSEADDR, выполняет bind/listen. </p>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classNetworkError.html" title="Ошибка сетевого взаимодействия (socket/bind/listen/recv/send).">NetworkError</a></td><td>при ошибке любого системного вызова. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a53a60b6b4f59970d99fed40bc4dd58a1" name="a53a60b6b4f59970d99fed40bc4dd58a1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53a60b6b4f59970d99fed40bc4dd58a1">&#9670;&#160;</a></span>verifyHash()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Communicator::verifyHash </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>login</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>salt</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>hash</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Проверяет соответствие hash = SHA256(salt + password). </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">login</td><td>Логин. </td></tr>
+    <tr><td class="paramname">salt</td><td>Соль (hex). </td></tr>
+    <tr><td class="paramname">hash</td><td>Ожидаемый хэш (hex). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true при совпадении. </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classBaseError.html" title="Ошибка работы с файлом базы аутентификации.">BaseError</a></td><td>если логин отсутствует в базе.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Сравнение выполняется в постоянном времени (VerifyBufsEqual). </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>src1/<a class="el" href="Communicator_8h_source.html">Communicator.h</a></li>
+<li>inc/<b>Communicator.cpp</b></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

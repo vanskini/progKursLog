@@ -1,0 +1,134 @@
+\doxysection{Класс Communicator}
+\hypertarget{classCommunicator}{}\label{classCommunicator}\index{Communicator@{Communicator}}
+
+
+TCP-\/сервер аутентификации и вычислений.  
+
+
+
+
+{\ttfamily \#include $<$Communicator.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classCommunicator_a9bba594a0085a3ba0aa31743e7ad713e}{Communicator}} (uint16\+\_\+t port, \mbox{\hyperlink{classBase}{Base}} \&base, \mbox{\hyperlink{classLogger}{Logger}} \&logger, \mbox{\hyperlink{classCalc}{Calc}} \&calc)
+\item 
+void \mbox{\hyperlink{classCommunicator_a142fae13b16b166519315f248a513c62}{start}} ()
+\begin{DoxyCompactList}\small\item\em Создаёт сокет, настраивает SO\+\_\+\+REUSEADDR, выполняет bind/listen. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCommunicator_afde01eacd25beca129f3ab3374ef078c}{run}} ()
+\begin{DoxyCompactList}\small\item\em Бесконечный цикл accept() с обработкой каждого клиента. \end{DoxyCompactList}\item 
+\Hypertarget{classCommunicator_a608949d7d49aa263743e56b8f0c81203}\label{classCommunicator_a608949d7d49aa263743e56b8f0c81203} 
+std\+::string {\bfseries sha256\+Hex} (const std\+::string \&input) const
+\begin{DoxyCompactList}\small\item\em Возвращает SHA-\/256 от строки в hex-\/представлении (нижний регистр). \end{DoxyCompactList}\item 
+std\+::tuple$<$ std\+::string, std\+::string, std\+::string $>$ \mbox{\hyperlink{classCommunicator_ae8873b35d5883912f344537548fc2e12}{parse\+Auth\+Message}} (const std\+::string \&msg) const
+\begin{DoxyCompactList}\small\item\em Разбирает auth-\/сообщение на компоненты. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classCommunicator_a53a60b6b4f59970d99fed40bc4dd58a1}{verify\+Hash}} (const std\+::string \&login, const std\+::string \&salt, const std\+::string \&hash) const
+\begin{DoxyCompactList}\small\item\em Проверяет соответствие hash = SHA256(salt + password). \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+TCP-\/сервер аутентификации и вычислений. 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classCommunicator_a9bba594a0085a3ba0aa31743e7ad713e}\label{classCommunicator_a9bba594a0085a3ba0aa31743e7ad713e} 
+\index{Communicator@{Communicator}!Communicator@{Communicator}}
+\index{Communicator@{Communicator}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{Communicator()}{Communicator()}}
+{\footnotesize\ttfamily Communicator\+::\+Communicator (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{port,  }\item[{\mbox{\hyperlink{classBase}{Base}} \&}]{base,  }\item[{\mbox{\hyperlink{classLogger}{Logger}} \&}]{logger,  }\item[{\mbox{\hyperlink{classCalc}{Calc}} \&}]{calc }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}{Аргументы}
+{\em port} & TCP-\/порт прослушивания. \\
+\hline
+{\em base} & Ссылка на базу учётных данных. \\
+\hline
+{\em logger} & Ссылка на логгер. \\
+\hline
+{\em calc} & Ссылка на вычислитель. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classCommunicator_ae8873b35d5883912f344537548fc2e12}\label{classCommunicator_ae8873b35d5883912f344537548fc2e12} 
+\index{Communicator@{Communicator}!parseAuthMessage@{parseAuthMessage}}
+\index{parseAuthMessage@{parseAuthMessage}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{parseAuthMessage()}{parseAuthMessage()}}
+{\footnotesize\ttfamily std\+::tuple$<$ std\+::string, std\+::string, std\+::string $>$ Communicator\+::parse\+Auth\+Message (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{msg }\end{DoxyParamCaption}) const}
+
+
+
+Разбирает auth-\/сообщение на компоненты. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em msg} & Сообщение длиной не менее 80 символов. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Кортеж (login, salt\+\_\+hex, hash\+\_\+hex). 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classCryptoError}{Crypto\+Error}} & если сообщение короче ожидаемого или логин пуст. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classCommunicator_afde01eacd25beca129f3ab3374ef078c}\label{classCommunicator_afde01eacd25beca129f3ab3374ef078c} 
+\index{Communicator@{Communicator}!run@{run}}
+\index{run@{run}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{run()}{run()}}
+{\footnotesize\ttfamily void Communicator\+::run (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Бесконечный цикл accept() с обработкой каждого клиента. 
+
+Исключения внутри serve\+Client логируются и не прерывают цикл. \Hypertarget{classCommunicator_a142fae13b16b166519315f248a513c62}\label{classCommunicator_a142fae13b16b166519315f248a513c62} 
+\index{Communicator@{Communicator}!start@{start}}
+\index{start@{start}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{start()}{start()}}
+{\footnotesize\ttfamily void Communicator\+::start (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Создаёт сокет, настраивает SO\+\_\+\+REUSEADDR, выполняет bind/listen. 
+
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classNetworkError}{Network\+Error}} & при ошибке любого системного вызова. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classCommunicator_a53a60b6b4f59970d99fed40bc4dd58a1}\label{classCommunicator_a53a60b6b4f59970d99fed40bc4dd58a1} 
+\index{Communicator@{Communicator}!verifyHash@{verifyHash}}
+\index{verifyHash@{verifyHash}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{verifyHash()}{verifyHash()}}
+{\footnotesize\ttfamily bool Communicator\+::verify\+Hash (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{login,  }\item[{const std\+::string \&}]{salt,  }\item[{const std\+::string \&}]{hash }\end{DoxyParamCaption}) const}
+
+
+
+Проверяет соответствие hash = SHA256(salt + password). 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em login} & Логин. \\
+\hline
+{\em salt} & Соль (hex). \\
+\hline
+{\em hash} & Ожидаемый хэш (hex). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true при совпадении. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classBaseError}{Base\+Error}} & если логин отсутствует в базе.\\
+\hline
+\end{DoxyExceptions}
+Сравнение выполняется в постоянном времени (Verify\+Bufs\+Equal). 
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+src1/\mbox{\hyperlink{Communicator_8h}{Communicator.\+h}}\item 
+inc/Communicator.\+cpp\end{DoxyCompactItemize}

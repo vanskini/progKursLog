@@ -1,0 +1,45 @@
+\doxysection{Файл src1/\+Communicator.h}
+\hypertarget{Communicator_8h}{}\label{Communicator_8h}\index{src1/Communicator.h@{src1/Communicator.h}}
+
+
+TCP-\/сервер\+: аутентификация клиентов и обработка запросов.  
+
+
+{\ttfamily \#include $<$string$>$}\newline
+{\ttfamily \#include $<$cstdint$>$}\newline
+{\ttfamily \#include $<$tuple$>$}\newline
+{\ttfamily \#include $<$vector$>$}\newline
+{\ttfamily \#include "{}Base.\+h"{}}\newline
+{\ttfamily \#include "{}Logger.\+h"{}}\newline
+{\ttfamily \#include "{}Calc.\+h"{}}\newline
+Граф включаемых заголовочных файлов для Communicator.\+h\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{Communicator_8h__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Классы}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classCommunicator}{Communicator}}
+\begin{DoxyCompactList}\small\item\em TCP-\/сервер аутентификации и вычислений. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+TCP-\/сервер\+: аутентификация клиентов и обработка запросов. 
+
+Протокол\+:
+\begin{DoxyEnumerate}
+\item Клиент отправляет auth-\/сообщение\+: {\ttfamily login + salt\+\_\+hex(16) + hash\+\_\+hex(64)}, где hash = SHA256(salt + password) в hex.
+\item Сервер отвечает строкой {\ttfamily OK} либо {\ttfamily ERR}.
+\item После успешной аутентификации клиент отправляет\+:
+\begin{DoxyItemize}
+\item uint32 N — число запросов;
+\item для каждого запроса\+: uint32 S и S float-\/значений.
+\end{DoxyItemize}
+\item Сервер на каждый запрос возвращает float — сумму квадратов.
+\end{DoxyEnumerate}
+
+Все целые и float передаются в сетевом порядке байтов. 

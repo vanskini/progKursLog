@@ -30,7 +30,7 @@ class Communicator {
 public:
     /**
      * @param port   TCP-порт прослушивания.
-     * @param base   Ссылка на базу учётных данных (время жизни ≥ Communicator).
+     * @param base   Ссылка на базу учётных данных.
      * @param logger Ссылка на логгер.
      * @param calc   Ссылка на вычислитель.
      */
