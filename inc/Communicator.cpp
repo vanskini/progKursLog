@@ -6,6 +6,7 @@
 #include <cryptopp/cryptlib.h>
 
 #include <sys/socket.h>
+#include <sys/time.h> // Добавлено для struct timeval
 #include <netinet/in.h>
 #include <arpa/inet.h>
 #include <unistd.h>
@@ -142,21 +143,51 @@ bool Communicator::verifyHash(const std::string& login,
 }
 
 bool Communicator::authenticate(int fd, std::string& outLogin) {
+    // 1. Устанавливаем таймаут на получение данных (5 секунд)
+    struct timeval tv;
+    tv.tv_sec = 5;
+    tv.tv_usec = 0;
+    ::setsockopt(fd, SOL_SOCKET, SO_RCVTIMEO, &tv, sizeof(tv));
+
     std::string data;
     char buf[AUTH_MAX];
 
     ssize_t r = ::recv(fd, buf, sizeof(buf), 0);
-    if (r <= 0) throw NetworkError("Connection closed during auth");
+    if (r <= 0) {
+        if (r < 0 && (errno == EAGAIN || errno == EWOULDBLOCK)) {
+            sendLine(fd, "ERR");
+            logger_.writeLog("Auth failed: timeout waiting for initial auth data", false);
+            return false;
+        }
+        throw NetworkError("Connection closed during auth");
+    }
     data.assign(buf, static_cast<size_t>(r));
 
+    // 2. Оставляем цикл ожидания фиксированной длины
     if (data.size() < AUTH_FIXED + 1) {
         while (data.size() < AUTH_FIXED + 1) {
             ssize_t r2 = ::recv(fd, buf, sizeof(buf), 0);
-            if (r2 <= 0) throw NetworkError("Connection closed during auth");
+            
+            if (r2 == 0) {
+                throw NetworkError("Connection closed during auth");
+            }
+            
+            if (r2 < 0) {
+                if (errno == EAGAIN || errno == EWOULDBLOCK) {
+                    // Сработал таймаут (клиент прислал меньше данных и замолчал)
+                    // Отправляем ошибку клиенту
+                    sendLine(fd, "ERR");
+                    logger_.writeLog("Auth failed: timeout waiting for complete auth message", false);
+                    return false;
+                }
+                throw NetworkError(std::string("recv: ") + std::strerror(errno));
+            }
+            
             data.append(buf, static_cast<size_t>(r2));
         }
     }
 
+    // 3. Дальше все как было - парсим и проверяем
     std::string login, salt, hash;
     try {
         std::tie(login, salt, hash) = parseAuthMessage(data);
