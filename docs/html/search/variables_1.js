@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['logfile_0',['logFile',['../structParams.html#a0df9a020ab892dd684833c2ec4c2f41c',1,'Params']]]
+  ['calc_0',['calc',['../structCommTest.html#ae8dce68977437af13e3271ecd65ec6b3',1,'CommTest']]]
 ];

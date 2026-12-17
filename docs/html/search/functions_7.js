@@ -1,6 +1,4 @@
 var searchData=
 [
-  ['sha256hex_0',['sha256Hex',['../classCommunicator.html#a608949d7d49aa263743e56b8f0c81203',1,'Communicator']]],
-  ['start_1',['start',['../classCommunicator.html#a142fae13b16b166519315f248a513c62',1,'Communicator']]],
-  ['sumsquares_2',['sumSquares',['../classCalc.html#a2abd8caac2a20c6d19de91da0b5bb6cb',1,'Calc']]]
+  ['main_0',['main',['../main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627',1,'main(int argc, char **argv):&#160;main.cpp'],['../test__main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4',1,'main():&#160;test_main.cpp']]]
 ];

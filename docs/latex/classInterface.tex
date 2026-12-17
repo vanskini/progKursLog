@@ -12,13 +12,13 @@
 \doxysubsubsection*{Открытые члены}
 \begin{DoxyCompactItemize}
 \item 
+\mbox{\hyperlink{classInterface_ae0e5b08ef260a27c1aabb8adc4570ef5}{Interface}} ()=default
+\item 
 bool \mbox{\hyperlink{classInterface_a6d5979a1d62901a42af36c4b6b90bf0b}{parse\+Arguments}} (int argc, char \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}argv)
 \begin{DoxyCompactList}\small\item\em Разбирает аргументы командной строки и заполняет params\+\_\+. \end{DoxyCompactList}\item 
-\Hypertarget{classInterface_afa46ce1470c0bed13e156d1a53882f5b}\label{classInterface_afa46ce1470c0bed13e156d1a53882f5b} 
-std\+::string {\bfseries display\+Help} () const
+std\+::string \mbox{\hyperlink{classInterface_afa46ce1470c0bed13e156d1a53882f5b}{display\+Help}} () const
 \begin{DoxyCompactList}\small\item\em Возвращает текст справки по использованию программы. \end{DoxyCompactList}\item 
-\Hypertarget{classInterface_a62595394f5a7b44232474cd260e25811}\label{classInterface_a62595394f5a7b44232474cd260e25811} 
-const \mbox{\hyperlink{structParams}{Params}} \& {\bfseries get\+Params} () const
+const \mbox{\hyperlink{structParams}{Params}} \& \mbox{\hyperlink{classInterface_a62595394f5a7b44232474cd260e25811}{get\+Params}} () const
 \begin{DoxyCompactList}\small\item\em Возвращает разобранные параметры запуска. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
@@ -33,7 +33,36 @@ const \mbox{\hyperlink{structParams}{Params}} \& {\bfseries get\+Params} () cons
 \item {\ttfamily -\/p}, {\ttfamily -\/-\/port \texorpdfstring{$<$}{<}n\texorpdfstring{$>$}{>}} — TCP-\/порт (1..65535). 
 \end{DoxyItemize}
 
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classInterface_ae0e5b08ef260a27c1aabb8adc4570ef5}\label{classInterface_ae0e5b08ef260a27c1aabb8adc4570ef5} 
+\index{Interface@{Interface}!Interface@{Interface}}
+\index{Interface@{Interface}!Interface@{Interface}}
+\doxysubsubsection{\texorpdfstring{Interface()}{Interface()}}
+{\footnotesize\ttfamily Interface\+::\+Interface (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [default]}}
+
+
+
 \doxysubsection{Методы}
+\Hypertarget{classInterface_afa46ce1470c0bed13e156d1a53882f5b}\label{classInterface_afa46ce1470c0bed13e156d1a53882f5b} 
+\index{Interface@{Interface}!displayHelp@{displayHelp}}
+\index{displayHelp@{displayHelp}!Interface@{Interface}}
+\doxysubsubsection{\texorpdfstring{displayHelp()}{displayHelp()}}
+{\footnotesize\ttfamily std\+::string Interface\+::display\+Help (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Возвращает текст справки по использованию программы. 
+
+\Hypertarget{classInterface_a62595394f5a7b44232474cd260e25811}\label{classInterface_a62595394f5a7b44232474cd260e25811} 
+\index{Interface@{Interface}!getParams@{getParams}}
+\index{getParams@{getParams}!Interface@{Interface}}
+\doxysubsubsection{\texorpdfstring{getParams()}{getParams()}}
+{\footnotesize\ttfamily const \mbox{\hyperlink{structParams}{Params}} \& Interface\+::get\+Params (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Возвращает разобранные параметры запуска. 
+
 \Hypertarget{classInterface_a6d5979a1d62901a42af36c4b6b90bf0b}\label{classInterface_a6d5979a1d62901a42af36c4b6b90bf0b} 
 \index{Interface@{Interface}!parseArguments@{parseArguments}}
 \index{parseArguments@{parseArguments}!Interface@{Interface}}
@@ -64,4 +93,4 @@ true, если аргументы корректны и можно запуск�
 Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
 \item 
 src1/\mbox{\hyperlink{Interface_8h}{Interface.\+h}}\item 
-inc/Interface.\+cpp\end{DoxyCompactItemize}
+inc/\mbox{\hyperlink{Interface_8cpp}{Interface.\+cpp}}\end{DoxyCompactItemize}

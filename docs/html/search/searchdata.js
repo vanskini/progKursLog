@@ -1,10 +1,11 @@
 var indexSectionsWithContent =
 {
-  0: "bcdefgilnprsvw",
+  0: "bcdefgilmnprstvw~",
   1: "bcilnp",
-  2: "bceil",
-  3: "cdfglprsvw",
-  4: "blp"
+  2: "bceilmt",
+  3: "bcdfgilmnprsvw~",
+  4: "bclp",
+  5: "bl"
 };
 
 var indexSectionNames =
@@ -13,7 +14,8 @@ var indexSectionNames =
   1: "classes",
   2: "files",
   3: "functions",
-  4: "variables"
+  4: "variables",
+  5: "defines"
 };
 
 var indexSectionLabels =
@@ -22,6 +24,7 @@ var indexSectionLabels =
   1: "Классы",
   2: "Файлы",
   3: "Функции",
-  4: "Переменные"
+  4: "Переменные",
+  5: "Макросы"
 };
 

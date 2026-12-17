@@ -1,0 +1,275 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Курсовая работа: Файл test_main.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Курсовая работа<span id="projectnumber">&#160;1</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">Классы</a> &#124;
+<a href="#define-members">Макросы</a> &#124;
+<a href="#func-members">Функции</a>  </div>
+  <div class="headertitle"><div class="title">Файл test_main.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &lt;UnitTest++/UnitTest++.h&gt;</code><br />
+<code>#include &lt;fstream&gt;</code><br />
+<code>#include &lt;cstdio&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
+<code>#include &lt;cmath&gt;</code><br />
+<code>#include &lt;limits&gt;</code><br />
+<code>#include &quot;<a class="el" href="Interface_8h_source.html">Interface.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="Base_8h_source.html">Base.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="Calc_8h_source.html">Calc.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="Logger_8h_source.html">Logger.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="Communicator_8h_source.html">Communicator.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="Errors_8h_source.html">Errors.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Граф включаемых заголовочных файлов для test_main.cpp:</div>
+<div class="dyncontent">
+<div class="center"><img src="test__main_8cpp__incl.png" border="0" usemap="#atest__main_8cpp" alt=""/></div>
+</div>
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Классы</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structBaseFileOk.html">BaseFileOk</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structBaseFileEmpty.html">BaseFileEmpty</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structBaseFileBad.html">BaseFileBad</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structLogFileTest.html">LogFileTest</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structCommTest.html">CommTest</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="define-members" name="define-members"></a>
+Макросы</h2></td></tr>
+<tr class="memitem:af320d624694385c982343a9f2d2b1ef5" id="r_af320d624694385c982343a9f2d2b1ef5"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="test__main_8cpp.html#af320d624694385c982343a9f2d2b1ef5">BASE_FILE</a>&#160;&#160;&#160;&quot;test_base.txt&quot;</td></tr>
+<tr class="separator:af320d624694385c982343a9f2d2b1ef5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a69d4676733f5e850f451942b6d901382" id="r_a69d4676733f5e850f451942b6d901382"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="test__main_8cpp.html#a69d4676733f5e850f451942b6d901382">LOG_FILE</a>&#160;&#160;&#160;&quot;test_log.txt&quot;</td></tr>
+<tr class="separator:a69d4676733f5e850f451942b6d901382"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Функции</h2></td></tr>
+<tr class="memitem:a2584ac91c798875841f82eee3986ecf1" id="r_a2584ac91c798875841f82eee3986ecf1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="test__main_8cpp.html#a2584ac91c798875841f82eee3986ecf1">SUITE</a> (BaseTests)</td></tr>
+<tr class="separator:a2584ac91c798875841f82eee3986ecf1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2c7e91434c8fa7cab37dbd2eacff1fef" id="r_a2c7e91434c8fa7cab37dbd2eacff1fef"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="test__main_8cpp.html#a2c7e91434c8fa7cab37dbd2eacff1fef">SUITE</a> (InterfaceParams)</td></tr>
+<tr class="separator:a2c7e91434c8fa7cab37dbd2eacff1fef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6bf432a44a6c94335b671b904a3991a7" id="r_a6bf432a44a6c94335b671b904a3991a7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="test__main_8cpp.html#a6bf432a44a6c94335b671b904a3991a7">SUITE</a> (InterfaceErrors)</td></tr>
+<tr class="separator:a6bf432a44a6c94335b671b904a3991a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abdb59ab78082cfc3012059200b8710ea" id="r_abdb59ab78082cfc3012059200b8710ea"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="test__main_8cpp.html#abdb59ab78082cfc3012059200b8710ea">SUITE</a> (CalcAndLogger)</td></tr>
+<tr class="separator:abdb59ab78082cfc3012059200b8710ea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af34ba9cd44d89d6b6c526edcc9938065" id="r_af34ba9cd44d89d6b6c526edcc9938065"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="test__main_8cpp.html#af34ba9cd44d89d6b6c526edcc9938065">SUITE</a> (CommunicatorTests)</td></tr>
+<tr class="separator:af34ba9cd44d89d6b6c526edcc9938065"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae66f6b31b5ad750f1fe042a706a4e3d4" id="r_ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="test__main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a> ()</td></tr>
+<tr class="separator:ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<h2 class="groupheader">Макросы</h2>
+<a id="af320d624694385c982343a9f2d2b1ef5" name="af320d624694385c982343a9f2d2b1ef5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af320d624694385c982343a9f2d2b1ef5">&#9670;&#160;</a></span>BASE_FILE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define BASE_FILE&#160;&#160;&#160;&quot;test_base.txt&quot;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a69d4676733f5e850f451942b6d901382" name="a69d4676733f5e850f451942b6d901382"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a69d4676733f5e850f451942b6d901382">&#9670;&#160;</a></span>LOG_FILE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LOG_FILE&#160;&#160;&#160;&quot;test_log.txt&quot;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<h2 class="groupheader">Функции</h2>
+<a id="ae66f6b31b5ad750f1fe042a706a4e3d4" name="ae66f6b31b5ad750f1fe042a706a4e3d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae66f6b31b5ad750f1fe042a706a4e3d4">&#9670;&#160;</a></span>main()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int main </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2584ac91c798875841f82eee3986ecf1" name="a2584ac91c798875841f82eee3986ecf1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2584ac91c798875841f82eee3986ecf1">&#9670;&#160;</a></span>SUITE() <span class="overload">[1/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">SUITE </td>
+          <td>(</td>
+          <td class="paramtype">BaseTests&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abdb59ab78082cfc3012059200b8710ea" name="abdb59ab78082cfc3012059200b8710ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abdb59ab78082cfc3012059200b8710ea">&#9670;&#160;</a></span>SUITE() <span class="overload">[2/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">SUITE </td>
+          <td>(</td>
+          <td class="paramtype">CalcAndLogger&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af34ba9cd44d89d6b6c526edcc9938065" name="af34ba9cd44d89d6b6c526edcc9938065"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af34ba9cd44d89d6b6c526edcc9938065">&#9670;&#160;</a></span>SUITE() <span class="overload">[3/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">SUITE </td>
+          <td>(</td>
+          <td class="paramtype">CommunicatorTests&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6bf432a44a6c94335b671b904a3991a7" name="a6bf432a44a6c94335b671b904a3991a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6bf432a44a6c94335b671b904a3991a7">&#9670;&#160;</a></span>SUITE() <span class="overload">[4/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">SUITE </td>
+          <td>(</td>
+          <td class="paramtype">InterfaceErrors&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2c7e91434c8fa7cab37dbd2eacff1fef" name="a2c7e91434c8fa7cab37dbd2eacff1fef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c7e91434c8fa7cab37dbd2eacff1fef">&#9670;&#160;</a></span>SUITE() <span class="overload">[5/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">SUITE </td>
+          <td>(</td>
+          <td class="paramtype">InterfaceParams&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

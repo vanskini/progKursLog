@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>vcalc: Класс Communicator</title>
+<title>Курсовая работа: Класс Communicator</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -21,7 +21,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">vcalc
+   <div id="projectname">Курсовая работа<span id="projectnumber">&#160;1</span>
    </div>
   </td>
  </tr>
@@ -85,15 +85,16 @@ $(function() {
 Открытые члены</h2></td></tr>
 <tr class="memitem:a9bba594a0085a3ba0aa31743e7ad713e" id="r_a9bba594a0085a3ba0aa31743e7ad713e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#a9bba594a0085a3ba0aa31743e7ad713e">Communicator</a> (uint16_t port, <a class="el" href="classBase.html">Base</a> &amp;base, <a class="el" href="classLogger.html">Logger</a> &amp;logger, <a class="el" href="classCalc.html">Calc</a> &amp;calc)</td></tr>
 <tr class="separator:a9bba594a0085a3ba0aa31743e7ad713e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4ced5362bf7438924f8d7f1b0c5ec391" id="r_a4ced5362bf7438924f8d7f1b0c5ec391"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#a4ced5362bf7438924f8d7f1b0c5ec391">~Communicator</a> ()</td></tr>
+<tr class="separator:a4ced5362bf7438924f8d7f1b0c5ec391"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a142fae13b16b166519315f248a513c62" id="r_a142fae13b16b166519315f248a513c62"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#a142fae13b16b166519315f248a513c62">start</a> ()</td></tr>
 <tr class="memdesc:a142fae13b16b166519315f248a513c62"><td class="mdescLeft">&#160;</td><td class="mdescRight">Создаёт сокет, настраивает SO_REUSEADDR, выполняет bind/listen.  <br /></td></tr>
 <tr class="separator:a142fae13b16b166519315f248a513c62"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afde01eacd25beca129f3ab3374ef078c" id="r_afde01eacd25beca129f3ab3374ef078c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#afde01eacd25beca129f3ab3374ef078c">run</a> ()</td></tr>
 <tr class="memdesc:afde01eacd25beca129f3ab3374ef078c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Бесконечный цикл accept() с обработкой каждого клиента.  <br /></td></tr>
 <tr class="separator:afde01eacd25beca129f3ab3374ef078c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a608949d7d49aa263743e56b8f0c81203" id="r_a608949d7d49aa263743e56b8f0c81203"><td class="memItemLeft" align="right" valign="top"><a id="a608949d7d49aa263743e56b8f0c81203" name="a608949d7d49aa263743e56b8f0c81203"></a>
-std::string&#160;</td><td class="memItemRight" valign="bottom"><b>sha256Hex</b> (const std::string &amp;input) const</td></tr>
-<tr class="memdesc:a608949d7d49aa263743e56b8f0c81203"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает SHA-256 от строки в hex-представлении (нижний регистр). <br /></td></tr>
+<tr class="memitem:a608949d7d49aa263743e56b8f0c81203" id="r_a608949d7d49aa263743e56b8f0c81203"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#a608949d7d49aa263743e56b8f0c81203">sha256Hex</a> (const std::string &amp;input) const</td></tr>
+<tr class="memdesc:a608949d7d49aa263743e56b8f0c81203"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает SHA-256 от строки в hex-представлении (нижний регистр).  <br /></td></tr>
 <tr class="separator:a608949d7d49aa263743e56b8f0c81203"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae8873b35d5883912f344537548fc2e12" id="r_ae8873b35d5883912f344537548fc2e12"><td class="memItemLeft" align="right" valign="top">std::tuple&lt; std::string, std::string, std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#ae8873b35d5883912f344537548fc2e12">parseAuthMessage</a> (const std::string &amp;msg) const</td></tr>
 <tr class="memdesc:ae8873b35d5883912f344537548fc2e12"><td class="mdescLeft">&#160;</td><td class="mdescRight">Разбирает auth-сообщение на компоненты.  <br /></td></tr>
@@ -154,6 +155,23 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><b>sha256Hex</b> 
 
 </div>
 </div>
+<a id="a4ced5362bf7438924f8d7f1b0c5ec391" name="a4ced5362bf7438924f8d7f1b0c5ec391"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ced5362bf7438924f8d7f1b0c5ec391">&#9670;&#160;</a></span>~Communicator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Communicator::~Communicator </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <h2 class="groupheader">Методы</h2>
 <a id="ae8873b35d5883912f344537548fc2e12" name="ae8873b35d5883912f344537548fc2e12"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae8873b35d5883912f344537548fc2e12">&#9670;&#160;</a></span>parseAuthMessage()</h2>
@@ -205,6 +223,26 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><b>sha256Hex</b> 
 
 <p>Бесконечный цикл accept() с обработкой каждого клиента. </p>
 <p>Исключения внутри serveClient логируются и не прерывают цикл. </p>
+
+</div>
+</div>
+<a id="a608949d7d49aa263743e56b8f0c81203" name="a608949d7d49aa263743e56b8f0c81203"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a608949d7d49aa263743e56b8f0c81203">&#9670;&#160;</a></span>sha256Hex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Communicator::sha256Hex </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>input</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Возвращает SHA-256 от строки в hex-представлении (нижний регистр). </p>
 
 </div>
 </div>
@@ -287,7 +325,7 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><b>sha256Hex</b> 
 </div>
 <hr/>Объявления и описания членов классов находятся в файлах:<ul>
 <li>src1/<a class="el" href="Communicator_8h_source.html">Communicator.h</a></li>
-<li>inc/<b>Communicator.cpp</b></li>
+<li>inc/<a class="el" href="Communicator_8cpp.html">Communicator.cpp</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['logger_0',['Logger',['../classLogger.html',1,'']]]
+  ['logfiletest_0',['LogFileTest',['../structLogFileTest.html',1,'']]],
+  ['logger_1',['Logger',['../classLogger.html',1,'']]]
 ];

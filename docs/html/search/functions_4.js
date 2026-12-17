@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['load_0',['load',['../classBase.html#adc24a05bde0f1416f848b48b6ca8dd1c',1,'Base']]],
-  ['logger_1',['Logger',['../classLogger.html#a9c5e75850db50c2698f7872e5910c567',1,'Logger']]]
+  ['getparams_0',['getParams',['../classInterface.html#a62595394f5a7b44232474cd260e25811',1,'Interface']]],
+  ['getpassword_1',['getPassword',['../classBase.html#ad4435a32e8e6d33ebf8d8d962994a6a3',1,'Base']]]
 ];

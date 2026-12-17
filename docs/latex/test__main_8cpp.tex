@@ -1,0 +1,105 @@
+\doxysection{Файл test\+\_\+main.\+cpp}
+\hypertarget{test__main_8cpp}{}\label{test__main_8cpp}\index{test\_main.cpp@{test\_main.cpp}}
+{\ttfamily \#include $<$Unit\+Test++/\+Unit\+Test++.\+h$>$}\newline
+{\ttfamily \#include $<$fstream$>$}\newline
+{\ttfamily \#include $<$cstdio$>$}\newline
+{\ttfamily \#include $<$string$>$}\newline
+{\ttfamily \#include $<$cmath$>$}\newline
+{\ttfamily \#include $<$limits$>$}\newline
+{\ttfamily \#include "{}Interface.\+h"{}}\newline
+{\ttfamily \#include "{}Base.\+h"{}}\newline
+{\ttfamily \#include "{}Calc.\+h"{}}\newline
+{\ttfamily \#include "{}Logger.\+h"{}}\newline
+{\ttfamily \#include "{}Communicator.\+h"{}}\newline
+{\ttfamily \#include "{}Errors.\+h"{}}\newline
+Граф включаемых заголовочных файлов для test\+\_\+main.\+cpp\+:
+% FIG 0
+\doxysubsubsection*{Классы}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{structBaseFileOk}{Base\+File\+Ok}}
+\item 
+struct \mbox{\hyperlink{structBaseFileEmpty}{Base\+File\+Empty}}
+\item 
+struct \mbox{\hyperlink{structBaseFileBad}{Base\+File\+Bad}}
+\item 
+struct \mbox{\hyperlink{structLogFileTest}{Log\+File\+Test}}
+\item 
+struct \mbox{\hyperlink{structCommTest}{Comm\+Test}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Макросы}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{test__main_8cpp_af320d624694385c982343a9f2d2b1ef5}{BASE\+\_\+\+FILE}}~"{}test\+\_\+base.\+txt"{}
+\item 
+\#define \mbox{\hyperlink{test__main_8cpp_a69d4676733f5e850f451942b6d901382}{LOG\+\_\+\+FILE}}~"{}test\+\_\+log.\+txt"{}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Функции}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{test__main_8cpp_a2584ac91c798875841f82eee3986ecf1}{SUITE}} (Base\+Tests)
+\item 
+\mbox{\hyperlink{test__main_8cpp_a2c7e91434c8fa7cab37dbd2eacff1fef}{SUITE}} (Interface\+Params)
+\item 
+\mbox{\hyperlink{test__main_8cpp_a6bf432a44a6c94335b671b904a3991a7}{SUITE}} (Interface\+Errors)
+\item 
+\mbox{\hyperlink{test__main_8cpp_abdb59ab78082cfc3012059200b8710ea}{SUITE}} (Calc\+And\+Logger)
+\item 
+\mbox{\hyperlink{test__main_8cpp_af34ba9cd44d89d6b6c526edcc9938065}{SUITE}} (Communicator\+Tests)
+\item 
+int \mbox{\hyperlink{test__main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}{main}} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Макросы}
+\Hypertarget{test__main_8cpp_af320d624694385c982343a9f2d2b1ef5}\label{test__main_8cpp_af320d624694385c982343a9f2d2b1ef5} 
+\index{test\_main.cpp@{test\_main.cpp}!BASE\_FILE@{BASE\_FILE}}
+\index{BASE\_FILE@{BASE\_FILE}!test\_main.cpp@{test\_main.cpp}}
+\doxysubsubsection{\texorpdfstring{BASE\_FILE}{BASE\_FILE}}
+{\footnotesize\ttfamily \#define BASE\+\_\+\+FILE~"{}test\+\_\+base.\+txt"{}}
+
+\Hypertarget{test__main_8cpp_a69d4676733f5e850f451942b6d901382}\label{test__main_8cpp_a69d4676733f5e850f451942b6d901382} 
+\index{test\_main.cpp@{test\_main.cpp}!LOG\_FILE@{LOG\_FILE}}
+\index{LOG\_FILE@{LOG\_FILE}!test\_main.cpp@{test\_main.cpp}}
+\doxysubsubsection{\texorpdfstring{LOG\_FILE}{LOG\_FILE}}
+{\footnotesize\ttfamily \#define LOG\+\_\+\+FILE~"{}test\+\_\+log.\+txt"{}}
+
+
+
+\doxysubsection{Функции}
+\Hypertarget{test__main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}\label{test__main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4} 
+\index{test\_main.cpp@{test\_main.cpp}!main@{main}}
+\index{main@{main}!test\_main.cpp@{test\_main.cpp}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily int main (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\Hypertarget{test__main_8cpp_a2584ac91c798875841f82eee3986ecf1}\label{test__main_8cpp_a2584ac91c798875841f82eee3986ecf1} 
+\index{test\_main.cpp@{test\_main.cpp}!SUITE@{SUITE}}
+\index{SUITE@{SUITE}!test\_main.cpp@{test\_main.cpp}}
+\doxysubsubsection{\texorpdfstring{SUITE()}{SUITE()}\hspace{0.1cm}{\footnotesize\ttfamily [1/5]}}
+{\footnotesize\ttfamily SUITE (\begin{DoxyParamCaption}\item[{Base\+Tests}]{ }\end{DoxyParamCaption})}
+
+\Hypertarget{test__main_8cpp_abdb59ab78082cfc3012059200b8710ea}\label{test__main_8cpp_abdb59ab78082cfc3012059200b8710ea} 
+\index{test\_main.cpp@{test\_main.cpp}!SUITE@{SUITE}}
+\index{SUITE@{SUITE}!test\_main.cpp@{test\_main.cpp}}
+\doxysubsubsection{\texorpdfstring{SUITE()}{SUITE()}\hspace{0.1cm}{\footnotesize\ttfamily [2/5]}}
+{\footnotesize\ttfamily SUITE (\begin{DoxyParamCaption}\item[{Calc\+And\+Logger}]{ }\end{DoxyParamCaption})}
+
+\Hypertarget{test__main_8cpp_af34ba9cd44d89d6b6c526edcc9938065}\label{test__main_8cpp_af34ba9cd44d89d6b6c526edcc9938065} 
+\index{test\_main.cpp@{test\_main.cpp}!SUITE@{SUITE}}
+\index{SUITE@{SUITE}!test\_main.cpp@{test\_main.cpp}}
+\doxysubsubsection{\texorpdfstring{SUITE()}{SUITE()}\hspace{0.1cm}{\footnotesize\ttfamily [3/5]}}
+{\footnotesize\ttfamily SUITE (\begin{DoxyParamCaption}\item[{Communicator\+Tests}]{ }\end{DoxyParamCaption})}
+
+\Hypertarget{test__main_8cpp_a6bf432a44a6c94335b671b904a3991a7}\label{test__main_8cpp_a6bf432a44a6c94335b671b904a3991a7} 
+\index{test\_main.cpp@{test\_main.cpp}!SUITE@{SUITE}}
+\index{SUITE@{SUITE}!test\_main.cpp@{test\_main.cpp}}
+\doxysubsubsection{\texorpdfstring{SUITE()}{SUITE()}\hspace{0.1cm}{\footnotesize\ttfamily [4/5]}}
+{\footnotesize\ttfamily SUITE (\begin{DoxyParamCaption}\item[{Interface\+Errors}]{ }\end{DoxyParamCaption})}
+
+\Hypertarget{test__main_8cpp_a2c7e91434c8fa7cab37dbd2eacff1fef}\label{test__main_8cpp_a2c7e91434c8fa7cab37dbd2eacff1fef} 
+\index{test\_main.cpp@{test\_main.cpp}!SUITE@{SUITE}}
+\index{SUITE@{SUITE}!test\_main.cpp@{test\_main.cpp}}
+\doxysubsubsection{\texorpdfstring{SUITE()}{SUITE()}\hspace{0.1cm}{\footnotesize\ttfamily [5/5]}}
+{\footnotesize\ttfamily SUITE (\begin{DoxyParamCaption}\item[{Interface\+Params}]{ }\end{DoxyParamCaption})}
+

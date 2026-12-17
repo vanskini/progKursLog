@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['verifyhash_0',['verifyHash',['../classCommunicator.html#a53a60b6b4f59970d99fed40bc4dd58a1',1,'Communicator']]]
+  ['networkerror_0',['NetworkError',['../classNetworkError.html#adf9c4848f21b05e03c0f4fb907fd3414',1,'NetworkError']]],
+  ['nocriterror_1',['NoCritError',['../classNoCritError.html#a6800a580f96b40c1fd4630dc65d3923c',1,'NoCritError']]]
 ];

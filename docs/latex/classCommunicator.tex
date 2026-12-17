@@ -14,12 +14,13 @@ TCP-\/сервер аутентификации и вычислений.
 \item 
 \mbox{\hyperlink{classCommunicator_a9bba594a0085a3ba0aa31743e7ad713e}{Communicator}} (uint16\+\_\+t port, \mbox{\hyperlink{classBase}{Base}} \&base, \mbox{\hyperlink{classLogger}{Logger}} \&logger, \mbox{\hyperlink{classCalc}{Calc}} \&calc)
 \item 
+\mbox{\hyperlink{classCommunicator_a4ced5362bf7438924f8d7f1b0c5ec391}{\texorpdfstring{$\sim$}{\string~}\+Communicator}} ()
+\item 
 void \mbox{\hyperlink{classCommunicator_a142fae13b16b166519315f248a513c62}{start}} ()
 \begin{DoxyCompactList}\small\item\em Создаёт сокет, настраивает SO\+\_\+\+REUSEADDR, выполняет bind/listen. \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classCommunicator_afde01eacd25beca129f3ab3374ef078c}{run}} ()
 \begin{DoxyCompactList}\small\item\em Бесконечный цикл accept() с обработкой каждого клиента. \end{DoxyCompactList}\item 
-\Hypertarget{classCommunicator_a608949d7d49aa263743e56b8f0c81203}\label{classCommunicator_a608949d7d49aa263743e56b8f0c81203} 
-std\+::string {\bfseries sha256\+Hex} (const std\+::string \&input) const
+std\+::string \mbox{\hyperlink{classCommunicator_a608949d7d49aa263743e56b8f0c81203}{sha256\+Hex}} (const std\+::string \&input) const
 \begin{DoxyCompactList}\small\item\em Возвращает SHA-\/256 от строки в hex-\/представлении (нижний регистр). \end{DoxyCompactList}\item 
 std\+::tuple$<$ std\+::string, std\+::string, std\+::string $>$ \mbox{\hyperlink{classCommunicator_ae8873b35d5883912f344537548fc2e12}{parse\+Auth\+Message}} (const std\+::string \&msg) const
 \begin{DoxyCompactList}\small\item\em Разбирает auth-\/сообщение на компоненты. \end{DoxyCompactList}\item 
@@ -48,6 +49,12 @@ TCP-\/сервер аутентификации и вычислений.
 {\em calc} & Ссылка на вычислитель. \\
 \hline
 \end{DoxyParams}
+\Hypertarget{classCommunicator_a4ced5362bf7438924f8d7f1b0c5ec391}\label{classCommunicator_a4ced5362bf7438924f8d7f1b0c5ec391} 
+\index{Communicator@{Communicator}!````~Communicator@{\texorpdfstring{$\sim$}{\string~}Communicator}}
+\index{````~Communicator@{\texorpdfstring{$\sim$}{\string~}Communicator}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Communicator()}{\string~Communicator()}}
+{\footnotesize\ttfamily Communicator\+::\texorpdfstring{$\sim$}{\string~}\+Communicator (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
 
 
 \doxysubsection{Методы}
@@ -84,7 +91,17 @@ TCP-\/сервер аутентификации и вычислений.
 
 Бесконечный цикл accept() с обработкой каждого клиента. 
 
-Исключения внутри serve\+Client логируются и не прерывают цикл. \Hypertarget{classCommunicator_a142fae13b16b166519315f248a513c62}\label{classCommunicator_a142fae13b16b166519315f248a513c62} 
+Исключения внутри serve\+Client логируются и не прерывают цикл. \Hypertarget{classCommunicator_a608949d7d49aa263743e56b8f0c81203}\label{classCommunicator_a608949d7d49aa263743e56b8f0c81203} 
+\index{Communicator@{Communicator}!sha256Hex@{sha256Hex}}
+\index{sha256Hex@{sha256Hex}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{sha256Hex()}{sha256Hex()}}
+{\footnotesize\ttfamily std\+::string Communicator\+::sha256\+Hex (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{input }\end{DoxyParamCaption}) const}
+
+
+
+Возвращает SHA-\/256 от строки в hex-\/представлении (нижний регистр). 
+
+\Hypertarget{classCommunicator_a142fae13b16b166519315f248a513c62}\label{classCommunicator_a142fae13b16b166519315f248a513c62} 
 \index{Communicator@{Communicator}!start@{start}}
 \index{start@{start}!Communicator@{Communicator}}
 \doxysubsubsection{\texorpdfstring{start()}{start()}}
@@ -131,4 +148,4 @@ true при совпадении.
 Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
 \item 
 src1/\mbox{\hyperlink{Communicator_8h}{Communicator.\+h}}\item 
-inc/Communicator.\+cpp\end{DoxyCompactItemize}
+inc/\mbox{\hyperlink{Communicator_8cpp}{Communicator.\+cpp}}\end{DoxyCompactItemize}

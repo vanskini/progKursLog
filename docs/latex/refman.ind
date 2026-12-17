@@ -1,82 +1,195 @@
 \begin{theindex}
 
+  \item {\texorpdfstring{$\sim$}{\string~}BaseFileBad}
+    \subitem {BaseFileBad}, \hyperpage{9}
+  \item {\texorpdfstring{$\sim$}{\string~}BaseFileEmpty}
+    \subitem {BaseFileEmpty}, \hyperpage{9}
+  \item {\texorpdfstring{$\sim$}{\string~}BaseFileOk}
+    \subitem {BaseFileOk}, \hyperpage{10}
+  \item {\texorpdfstring{$\sim$}{\string~}CommTest}
+    \subitem {CommTest}, \hyperpage{12}
+  \item {\texorpdfstring{$\sim$}{\string~}Communicator}
+    \subitem {Communicator}, \hyperpage{13}
+  \item {\texorpdfstring{$\sim$}{\string~}LogFileTest}
+    \subitem {LogFileTest}, \hyperpage{18}
+  \item {\texorpdfstring{$\sim$}{\string~}Logger}
+    \subitem {Logger}, \hyperpage{19}
+
+  \indexspace
+
   \item {Base}, \hyperpage{7}
+    \subitem {findLogin}, \hyperpage{7}
     \subitem {getPassword}, \hyperpage{7}
-    \subitem {load}, \hyperpage{7}
+    \subitem {load}, \hyperpage{8}
+  \item {base}
+    \subitem {CommTest}, \hyperpage{12}
+  \item {BASE\_FILE}
+    \subitem {test\_main.cpp}, \hyperpage{33}
   \item {BaseError}, \hyperpage{8}
+    \subitem {BaseError}, \hyperpage{9}
+  \item {baseFile}
+    \subitem {Params}, \hyperpage{22}
+  \item {BaseFileBad}, \hyperpage{9}
+    \subitem {\texorpdfstring{$\sim$}{\string~}BaseFileBad}, 
+		\hyperpage{9}
+    \subitem {BaseFileBad}, \hyperpage{9}
+  \item {BaseFileEmpty}, \hyperpage{9}
+    \subitem {\texorpdfstring{$\sim$}{\string~}BaseFileEmpty}, 
+		\hyperpage{9}
+    \subitem {BaseFileEmpty}, \hyperpage{9}
+  \item {BaseFileOk}, \hyperpage{10}
+    \subitem {\texorpdfstring{$\sim$}{\string~}BaseFileOk}, 
+		\hyperpage{10}
+    \subitem {BaseFileOk}, \hyperpage{10}
 
   \indexspace
 
-  \item {Calc}, \hyperpage{9}
-    \subitem {sumSquares}, \hyperpage{10}
-  \item {Communicator}, \hyperpage{10}
-    \subitem {Communicator}, \hyperpage{11}
-    \subitem {parseAuthMessage}, \hyperpage{11}
-    \subitem {run}, \hyperpage{12}
-    \subitem {start}, \hyperpage{12}
-    \subitem {verifyHash}, \hyperpage{12}
-  \item {CryptoError}, \hyperpage{13}
+  \item {Calc}, \hyperpage{10}
+    \subitem {sumSquares}, \hyperpage{11}
+  \item {calc}
+    \subitem {CommTest}, \hyperpage{12}
+  \item {CommTest}, \hyperpage{11}
+    \subitem {\texorpdfstring{$\sim$}{\string~}CommTest}, 
+		\hyperpage{12}
+    \subitem {base}, \hyperpage{12}
+    \subitem {calc}, \hyperpage{12}
+    \subitem {CommTest}, \hyperpage{12}
+    \subitem {logger}, \hyperpage{12}
+  \item {Communicator}, \hyperpage{12}
+    \subitem {\texorpdfstring{$\sim$}{\string~}Communicator}, 
+		\hyperpage{13}
+    \subitem {Communicator}, \hyperpage{13}
+    \subitem {parseAuthMessage}, \hyperpage{13}
+    \subitem {run}, \hyperpage{13}
+    \subitem {sha256Hex}, \hyperpage{14}
+    \subitem {start}, \hyperpage{14}
+    \subitem {verifyHash}, \hyperpage{14}
+  \item {CryptoError}, \hyperpage{15}
+    \subitem {CryptoError}, \hyperpage{15}
 
   \indexspace
 
+  \item {displayHelp}
+    \subitem {Interface}, \hyperpage{16}
+
+  \indexspace
+
+  \item {findLogin}
+    \subitem {Base}, \hyperpage{7}
+
+  \indexspace
+
+  \item {getParams}
+    \subitem {Interface}, \hyperpage{16}
   \item {getPassword}
     \subitem {Base}, \hyperpage{7}
 
   \indexspace
 
-  \item {Interface}, \hyperpage{14}
-    \subitem {parseArguments}, \hyperpage{14}
-  \item {InterfaceError}, \hyperpage{15}
+  \item {inc/Base.cpp}, \hyperpage{25}
+  \item {inc/Calc.cpp}, \hyperpage{25}
+  \item {inc/Communicator.cpp}, \hyperpage{25}
+  \item {inc/Interface.cpp}, \hyperpage{26}
+  \item {inc/Logger.cpp}, \hyperpage{26}
+  \item {inc/main.cpp}, \hyperpage{26}
+  \item {Interface}, \hyperpage{15}
+    \subitem {displayHelp}, \hyperpage{16}
+    \subitem {getParams}, \hyperpage{16}
+    \subitem {Interface}, \hyperpage{16}
+    \subitem {parseArguments}, \hyperpage{16}
+  \item {InterfaceError}, \hyperpage{17}
+    \subitem {InterfaceError}, \hyperpage{18}
 
   \indexspace
 
   \item {load}
-    \subitem {Base}, \hyperpage{7}
-  \item {Logger}, \hyperpage{16}
-    \subitem {Logger}, \hyperpage{17}
-    \subitem {writeLog}, \hyperpage{17}
+    \subitem {Base}, \hyperpage{8}
+  \item {LOG\_FILE}
+    \subitem {test\_main.cpp}, \hyperpage{33}
+  \item {logFile}
+    \subitem {Params}, \hyperpage{22}
+  \item {LogFileTest}, \hyperpage{18}
+    \subitem {\texorpdfstring{$\sim$}{\string~}LogFileTest}, 
+		\hyperpage{18}
+    \subitem {LogFileTest}, \hyperpage{18}
+    \subitem {readLog}, \hyperpage{18}
+  \item {Logger}, \hyperpage{18}
+    \subitem {\texorpdfstring{$\sim$}{\string~}Logger}, \hyperpage{19}
+    \subitem {Logger}, \hyperpage{19}
+    \subitem {writeLog}, \hyperpage{19}
+  \item {logger}
+    \subitem {CommTest}, \hyperpage{12}
 
   \indexspace
 
-  \item {NetworkError}, \hyperpage{17}
-  \item {NoCritError}, \hyperpage{19}
+  \item {main}
+    \subitem {main.cpp}, \hyperpage{26}
+    \subitem {test\_main.cpp}, \hyperpage{33}
+  \item {main.cpp}
+    \subitem {main}, \hyperpage{26}
 
   \indexspace
 
-  \item {Params}, \hyperpage{20}
+  \item {NetworkError}, \hyperpage{20}
+    \subitem {NetworkError}, \hyperpage{20}
+  \item {NoCritError}, \hyperpage{20}
+    \subitem {NoCritError}, \hyperpage{21}
+
+  \indexspace
+
+  \item {Params}, \hyperpage{21}
+    \subitem {baseFile}, \hyperpage{22}
+    \subitem {logFile}, \hyperpage{22}
+    \subitem {port}, \hyperpage{22}
   \item {parseArguments}
-    \subitem {Interface}, \hyperpage{14}
+    \subitem {Interface}, \hyperpage{16}
   \item {parseAuthMessage}
-    \subitem {Communicator}, \hyperpage{11}
-  \item {ProgramError}, \hyperpage{21}
-    \subitem {ProgramError}, \hyperpage{21}
+    \subitem {Communicator}, \hyperpage{13}
+  \item {port}
+    \subitem {Params}, \hyperpage{22}
+  \item {ProgramError}, \hyperpage{22}
+    \subitem {ProgramError}, \hyperpage{22}
 
   \indexspace
 
+  \item {readLog}
+    \subitem {LogFileTest}, \hyperpage{18}
   \item {run}
-    \subitem {Communicator}, \hyperpage{12}
+    \subitem {Communicator}, \hyperpage{13}
 
   \indexspace
 
-  \item {src1/Base.h}, \hyperpage{23, 24}
-  \item {src1/Calc.h}, \hyperpage{24, 25}
-  \item {src1/Communicator.h}, \hyperpage{25, 26}
-  \item {src1/Errors.h}, \hyperpage{27, 28}
-  \item {src1/Interface.h}, \hyperpage{28, 29}
-  \item {src1/Logger.h}, \hyperpage{30, 31}
+  \item {sha256Hex}
+    \subitem {Communicator}, \hyperpage{14}
+  \item {src1/Base.h}, \hyperpage{26, 27}
+  \item {src1/Calc.h}, \hyperpage{27, 28}
+  \item {src1/Communicator.h}, \hyperpage{28, 29}
+  \item {src1/Errors.h}, \hyperpage{29, 30}
+  \item {src1/Interface.h}, \hyperpage{30, 31}
+  \item {src1/Logger.h}, \hyperpage{31, 32}
   \item {start}
-    \subitem {Communicator}, \hyperpage{12}
+    \subitem {Communicator}, \hyperpage{14}
+  \item {SUITE}
+    \subitem {test\_main.cpp}, \hyperpage{33}
   \item {sumSquares}
-    \subitem {Calc}, \hyperpage{10}
+    \subitem {Calc}, \hyperpage{11}
+
+  \indexspace
+
+  \item {test\_main.cpp}, \hyperpage{32}
+    \subitem {BASE\_FILE}, \hyperpage{33}
+    \subitem {LOG\_FILE}, \hyperpage{33}
+    \subitem {main}, \hyperpage{33}
+    \subitem {SUITE}, \hyperpage{33}
 
   \indexspace
 
   \item {verifyHash}
-    \subitem {Communicator}, \hyperpage{12}
+    \subitem {Communicator}, \hyperpage{14}
 
   \indexspace
 
   \item {writeLog}
-    \subitem {Logger}, \hyperpage{17}
+    \subitem {Logger}, \hyperpage{19}
 
 \end{theindex}
