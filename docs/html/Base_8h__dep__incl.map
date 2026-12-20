@@ -1,0 +1,15 @@
+<map id="src1/Base.h" name="src1/Base.h">
+<area shape="rect" id="Node000001" title="Загрузка и поиск учётных данных в текстовой базе." alt="" coords="157,5,254,31"/>
+<area shape="rect" id="Node000002" href="$Base_8cpp.html" title=" " alt="" coords="5,79,109,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="171,39,83,81,80,76,168,34"/>
+<area shape="rect" id="Node000003" href="$main_8cpp.html" title=" " alt="" coords="51,152,157,177"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="191,44,114,153,110,150,187,41"/>
+<area shape="rect" id="Node000004" href="$Communicator_8h.html" title="TCP&#45;сервер: аутентификация клиентов и обработка запросов." alt="" coords="184,79,344,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="226,40,257,77,252,80,222,43"/>
+<area shape="rect" id="Node000006" href="$test__main_8cpp.html" title=" " alt="" coords="372,152,487,177"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="264,32,311,51,358,77,398,115,424,150,420,154,394,118,354,81,309,55,262,37"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="227,112,131,154,129,149,225,107"/>
+<area shape="rect" id="Node000005" href="$Communicator_8cpp.html" title=" " alt="" coords="181,152,347,177"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="267,118,267,152,261,152,261,118"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="304,107,403,149,401,154,302,112"/>
+</map>

@@ -6,7 +6,7 @@
 #include <cryptopp/cryptlib.h>
 
 #include <sys/socket.h>
-#include <sys/time.h> // Добавлено для struct timeval
+#include <sys/time.h>
 #include <netinet/in.h>
 #include <arpa/inet.h>
 #include <unistd.h>
